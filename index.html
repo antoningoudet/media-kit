@@ -40,6 +40,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--background); color: var(--text); font-family: var(--font-body); font-size: 15px; line-height: 21px; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
+p { margin: 0; }
 img { display: block; max-width: 100%; }
 
 .wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--space-four); }
@@ -97,7 +98,10 @@ section { padding: var(--space-six) 0 0; }
 .bar { display: grid; grid-template-columns: 112px 1fr 52px; align-items: center; gap: var(--space-two); font-size: 13px; line-height: 18px; }
 .bar__name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .bar__track { height: 8px; background: var(--background-selected); border-radius: 4px; overflow: hidden; }
-.bar__fill { height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
+.bar__fill { height: 100%; background: var(--text-secondary); border-radius: 0 4px 4px 0; }
+.bar--top .bar__fill { background: var(--accent); }
+.bar--muted .bar__fill { background: var(--deep-border); }
+.bar--muted .bar__name { color: var(--text-secondary); }
 .bar__value { text-align: right; font-family: var(--font-display); font-weight: 800; font-size: 15px; }
 
 .kv { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-three); margin-top: var(--space-three); }
@@ -354,10 +358,12 @@ footer { padding: var(--space-five) 0 var(--space-six); }
     ul.innerHTML = '';
     var total = sum(rows.map(function (r) { return r.value; }));
     var max = Math.max.apply(null, rows.map(function (r) { return r.value; }));
+    // Le volt ne marque que la valeur dominante d'une vraie catégorie (jamais « Autres » ni « Non renseigné »)
+    var topValue = Math.max.apply(null, rows.filter(function (r) { return !r.muted; }).map(function (r) { return r.value; }));
     rows.forEach(function (r) {
       var share = total ? r.value / total : 0;
       var li = document.createElement('li');
-      li.className = 'bar';
+      li.className = 'bar' + (r.muted ? ' bar--muted' : (r.value === topValue ? ' bar--top' : ''));
       li.title = r.name + ' : ' + pctFmt.format(share) + ' (' + nf.format(r.value) + ' abonnés)';
       li.setAttribute('aria-label', li.title);
       li.innerHTML =
@@ -375,7 +381,7 @@ footer { padding: var(--space-five) 0 var(--space-six); }
     var top = sorted.slice(0, n);
     var rest = sum(sorted.slice(n).map(function (r) { return r.value; }));
     var rows = top.map(function (r) { return { name: label(r.dimension_values[0]), value: r.value }; });
-    if (rest > 0) rows.push({ name: 'Autres', value: rest });
+    if (rest > 0) rows.push({ name: 'Autres', value: rest, muted: true });
     return rows;
   }
 
@@ -430,7 +436,7 @@ footer { padding: var(--space-five) 0 var(--space-six); }
     renderBars('a-age', age);
     var genderNames = { F: 'Femmes', M: 'Hommes', U: 'Non renseigné' };
     var gender = audienceOf(stats, 'gender').slice().sort(function (x, y) { return y.value - x.value; })
-      .map(function (r) { return { name: genderNames[r.dimension_values[0]] || r.dimension_values[0], value: r.value }; });
+      .map(function (r) { return { name: genderNames[r.dimension_values[0]] || r.dimension_values[0], value: r.value, muted: r.dimension_values[0] === 'U' }; });
     renderBars('a-gender', gender);
     renderBars('a-country', topWithOthers(audienceOf(stats, 'country'), 5, function (code) {
       try { return regions ? regions.of(code) : code; } catch (e) { return code; }

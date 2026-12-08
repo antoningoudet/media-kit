@@ -89,7 +89,7 @@ span[style*="font-size: 45px; line-height: 42px; min-width: 150px"]{min-width:11
     box.innerHTML = '';
     list.slice(0, 6).forEach(function (r) {
       var a = document.createElement('a'); a.href = r.permalink; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('style', STY.reel);
-      var img = document.createElement('img'); img.src = r.thumbnail_url; img.alt = 'Aperçu du reel'; img.setAttribute('style', STY.reelImg);
+      var img = document.createElement('img'); img.onerror = function () { this.onerror = null; this.src = 'assets/reels/' + r.id + '.jpg'; }; img.src = r.thumbnail_url; img.alt = 'Aperçu du reel'; img.setAttribute('style', STY.reelImg);
       var v = document.createElement('span'); v.setAttribute('style', STY.reelViews); v.textContent = compact(r.views) + ' vues';
       var c = document.createElement('span'); c.setAttribute('style', STY.reelCap); c.textContent = cleanCaption(r.caption);
       a.appendChild(img); a.appendChild(v); a.appendChild(c); box.appendChild(a);

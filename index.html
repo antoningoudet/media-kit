@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antonin Goudet — Kit média</title>
+<meta name="description" content="Kit média d'Antonin Goudet (@antonin_gdt), créateur de contenu triathlon et sports d'endurance. Statistiques Instagram mises à jour chaque jour.">
+<meta property="og:title" content="Antonin Goudet — Kit média">
+<meta property="og:description" content="Créateur de contenu triathlon et endurance. Stats Instagram à jour, formats et collaborations.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f0f0f">
+<style>
+@font-face { font-family: "Archivo Condensed"; src: url("assets/fonts/ArchivoCondensed-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-400.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-500.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Inter"; src: url("assets/fonts/Inter-600.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+:root {
+  /* Tokens WattsUp « Volt », thème sombre */
+  --volt: #c9f230;
+  --on-volt: #141414;
+  --text: #f2f2f2;
+  --text-secondary: #8e8e8e;
+  --background: #0f0f0f;
+  --background-element: #1a1a1a;
+  --background-selected: #262626;
+  --border: #232323;
+  --accent: var(--volt);
+  --deep: #2a2a2a;
+  --deep-border: #3a3a3a;
+  --font-display: "Archivo Condensed", "Arial Narrow", sans-serif;
+  --font-body: Inter, system-ui, -apple-system, sans-serif;
+  --space-one: 4px; --space-two: 8px; --space-three: 16px; --space-four: 24px; --space-five: 32px; --space-six: 64px;
+  --radius-sm: 8px; --radius-md: 12px; --radius-pill: 999px; --radius-tag: 4px;
+  --tag-skew: -12deg;
+  --pressed: 0.55;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--background); color: var(--text); font-family: var(--font-body); font-size: 15px; line-height: 21px; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--space-four); }
+.display { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; letter-spacing: .2px; }
+.label { font-weight: 500; font-size: 11px; line-height: 14px; letter-spacing: 1px; text-transform: uppercase; color: var(--text-secondary); }
+.meta { font-size: 13px; line-height: 18px; color: var(--text-secondary); }
+.card { background: var(--background-element); border: 1px solid var(--border); border-radius: var(--radius-md); padding: var(--space-three); }
+
+/* Bouton (un seul volt par écran) */
+.button { display: inline-flex; align-items: center; justify-content: center; height: 44px; padding: 0 var(--space-four); border-radius: var(--radius-pill); font-weight: 600; font-size: 14px; line-height: 18px; text-decoration: none; white-space: nowrap; }
+.button--primary { background: var(--volt); color: var(--on-volt); }
+.button--secondary { border: 1px solid var(--text); color: var(--text); }
+.button:active { opacity: var(--pressed); }
+.button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Étiquette biseautée (format) */
+.tag { display: inline-block; padding: 0 7px; border-radius: var(--radius-tag); background: var(--background-selected); transform: skewX(var(--tag-skew)); vertical-align: 1px; }
+.tag > span { display: inline-block; transform: skewX(12deg); font-family: var(--font-display); font-weight: 800; font-size: 15px; line-height: 19px; letter-spacing: .3px; text-transform: uppercase; color: var(--text); }
+
+/* En-tête */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-three); padding: var(--space-four) 0; border-bottom: 1px solid var(--border); }
+.topbar__name { font-size: 20px; line-height: 20px; margin: 0; }
+
+.hero { display: grid; grid-template-columns: auto 1fr; gap: var(--space-five); align-items: center; padding: var(--space-six) 0 var(--space-five); }
+.avatar { width: 148px; height: 148px; border-radius: 50%; object-fit: cover; background: var(--background-selected); border: 1px solid var(--border); }
+.avatar--fallback { display: flex; align-items: center; justify-content: center; font-size: 48px; }
+.hero__title { font-size: 64px; line-height: 60px; margin: var(--space-two) 0 var(--space-three); }
+.hero__tagline { font-size: 20px; line-height: 26px; font-weight: 500; margin: 0 0 var(--space-three); }
+.hero__text { max-width: 640px; color: var(--text); margin: 0 0 var(--space-four); }
+.hero__links { display: flex; flex-wrap: wrap; gap: var(--space-two); align-items: center; }
+
+/* Bande de stats */
+.stats { display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--background-element); }
+.stat { padding: var(--space-three); border-left: 1px solid var(--border); min-width: 0; }
+.stat:first-child { border-left: 0; }
+.stat__value { font-size: 40px; line-height: 40px; margin: var(--space-two) 0 var(--space-one); white-space: nowrap; }
+.stat__hint { font-size: 12px; line-height: 16px; color: var(--text-secondary); }
+.updated { margin: var(--space-two) 0 0; }
+
+/* Sections */
+section { padding: var(--space-six) 0 0; }
+.section__head { display: flex; align-items: baseline; gap: var(--space-three); margin-bottom: var(--space-four); border-bottom: 1px solid var(--border); padding-bottom: var(--space-three); }
+.section__num { font-size: 20px; color: var(--text-secondary); }
+.section__title { font-size: 36px; line-height: 36px; margin: 0; }
+.lead { font-size: 17px; line-height: 25px; max-width: 760px; margin: 0 0 var(--space-four); }
+.grid { display: grid; gap: var(--space-three); }
+.grid--2 { grid-template-columns: repeat(2, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+.card__title { font-size: 22px; line-height: 24px; margin: 0 0 var(--space-two); }
+.card p { margin: 0; }
+
+/* Barres (une série par liste, valeur au bout) */
+.bars { list-style: none; margin: var(--space-three) 0 0; padding: 0; display: grid; gap: 10px; }
+.bar { display: grid; grid-template-columns: 112px 1fr 52px; align-items: center; gap: var(--space-two); font-size: 13px; line-height: 18px; }
+.bar__name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar__track { height: 8px; background: var(--background-selected); border-radius: 4px; overflow: hidden; }
+.bar__fill { height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
+.bar__value { text-align: right; font-family: var(--font-display); font-weight: 800; font-size: 15px; }
+
+.kv { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--space-three); margin-top: var(--space-three); }
+.kv__value { font-size: 28px; line-height: 28px; margin-top: var(--space-two); }
+
+/* Reels */
+.reels { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--space-three); }
+.reel { text-decoration: none; display: flex; flex-direction: column; gap: var(--space-two); }
+.reel__thumb { aspect-ratio: 9 / 16; width: 100%; object-fit: cover; border-radius: var(--radius-md); border: 1px solid var(--border); background: var(--background-element); }
+.reel__views { font-size: 22px; line-height: 22px; }
+.reel__meta { font-size: 12px; line-height: 16px; color: var(--text-secondary); }
+.reel__caption { font-size: 12px; line-height: 16px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.reel:hover .reel__thumb { border-color: var(--text-secondary); }
+
+.formats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-three); }
+.series { list-style: none; margin: var(--space-three) 0 0; padding: 0; }
+.series li { display: flex; justify-content: space-between; gap: var(--space-three); align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--border); }
+.series__name { font-size: 20px; line-height: 24px; }
+
+/* Offres */
+.offer__price { font-size: 28px; line-height: 28px; margin-top: var(--space-three); }
+
+/* Partenaires */
+.case { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-two); margin-top: var(--space-three); }
+.case__value { font-size: 24px; line-height: 24px; }
+
+/* Calendrier */
+.race { display: flex; align-items: baseline; gap: var(--space-two); padding: 12px 0; border-bottom: 1px solid var(--border); }
+.race__name { font-size: 20px; line-height: 24px; margin: 0; }
+
+/* Contact */
+.contact { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-four); padding: var(--space-five); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--background-element); }
+.contact__title { font-size: 44px; line-height: 44px; margin: 0 0 var(--space-two); }
+footer { padding: var(--space-five) 0 var(--space-six); }
+
+[data-empty] { display: none; }
+
+@media (max-width: 900px) {
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stat { border-left: 0; border-top: 1px solid var(--border); }
+  .stat:nth-child(-n+2) { border-top: 0; }
+  .stat:nth-child(even) { border-left: 1px solid var(--border); }
+  .stat:last-child { grid-column: 1 / -1; border-left: 0; }
+  .grid--3, .grid--4, .formats { grid-template-columns: repeat(2, 1fr); }
+  .reels { grid-template-columns: repeat(3, 1fr); }
+  .kv { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+  .wrap { padding: 0 var(--space-three); }
+  .hero { grid-template-columns: 1fr; gap: var(--space-four); padding-top: var(--space-five); }
+  .avatar { width: 112px; height: 112px; }
+  .hero__title { font-size: 48px; line-height: 46px; }
+  .grid--2, .grid--3, .grid--4, .formats { grid-template-columns: 1fr; }
+  .reels { grid-template-columns: repeat(2, 1fr); }
+  .kv { grid-template-columns: repeat(2, 1fr); }
+  .section__title { font-size: 30px; line-height: 30px; }
+  .contact__title { font-size: 34px; line-height: 34px; }
+  .topbar .button { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="topbar">
+    <p class="display topbar__name">Antonin Goudet</p>
+    <a class="button button--primary" href="mailto:contact@antoningoudet.com?subject=Collaboration%20avec%20%40antonin_gdt">Travaillons ensemble</a>
+  </header>
+
+  <div class="hero">
+    <div id="avatar-slot"><div class="avatar avatar--fallback display" aria-hidden="true">AG</div></div>
+    <div>
+      <p class="label">Kit média · triathlon &amp; endurance</p>
+      <h1 class="display hero__title">@antonin_gdt</h1>
+      <p class="hero__tagline">Comme un triathlète pro, sans le niveau.</p>
+      <p class="hero__text">Antonin crée du contenu autour du triathlon et des sports d'endurance. Il partage ses entraînements, ses compétitions, sa progression, son matériel et ses aventures sportives, avec une approche accessible et spontanée. Une grande partie de ses contenus est éducative : expliquer, vulgariser et transmettre des conseils concrets sur l'entraînement, le matériel, la nutrition et la préparation de course.</p>
+      <div class="hero__links">
+        <a class="button button--secondary" href="https://www.instagram.com/antonin_gdt/" target="_blank" rel="noopener">Instagram</a>
+        <a class="button button--secondary" href="https://www.strava.com/athletes/135220690" target="_blank" rel="noopener">Strava</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats" aria-label="Statistiques Instagram">
+    <div class="stat"><p class="label">Abonnés</p><p class="display stat__value" id="s-followers">–</p><p class="stat__hint" id="s-followers-hint">Instagram</p></div>
+    <div class="stat"><p class="label">Vues · 30 j</p><p class="display stat__value" id="s-views">–</p><p class="stat__hint">Reels, posts et stories</p></div>
+    <div class="stat"><p class="label">Comptes touchés · 30 j</p><p class="display stat__value" id="s-reach">–</p><p class="stat__hint">Comptes uniques</p></div>
+    <div class="stat"><p class="label">Engagement · 30 j</p><p class="display stat__value" id="s-engagement">–</p><p class="stat__hint">Interactions ÷ comptes touchés</p></div>
+    <div class="stat"><p class="label">Vues moyennes / reel</p><p class="display stat__value" id="s-avg-views">–</p><p class="stat__hint" id="s-avg-views-hint">Reels des 90 derniers jours</p></div>
+  </div>
+  <p class="meta updated" id="updated">Statistiques Instagram mises à jour automatiquement chaque jour.</p>
+
+  <!-- 01 -->
+  <section aria-labelledby="t-vision">
+    <div class="section__head"><span class="display section__num">01</span><h2 class="display section__title" id="t-vision">Vision &amp; valeurs</h2></div>
+    <p class="lead">Partager la passion du triathlon et rendre ce sport accessible : l'expliquer, le raconter, et montrer qu'on peut y être légitime sans être « fort ».</p>
+    <div class="grid grid--3">
+      <div class="card"><h3 class="display card__title">Authenticité</h3><p>Être proche des gens et créer du contenu honnête.</p></div>
+      <div class="card"><h3 class="display card__title">Accessibilité</h3><p>Simplifier le triathlon, sortir de l'élitisme, être légitime par la passion.</p></div>
+      <div class="card"><h3 class="display card__title">Performance</h3><p>Progresser en continu et chercher la meilleure version de soi.</p></div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section aria-labelledby="t-community">
+    <div class="section__head"><span class="display section__num">02</span><h2 class="display section__title" id="t-community">Communauté</h2></div>
+    <p class="lead">Une audience engagée autour d'une nouvelle génération de pratiquants d'endurance : triathlon, vélo et course à pied, attentive aux nouvelles pratiques, aux produits et aux expériences sportives.</p>
+
+    <div class="grid grid--2" id="audience">
+      <div class="card"><p class="label">Âge des abonnés</p><ul class="bars" id="a-age"></ul></div>
+      <div class="card"><p class="label">Genre des abonnés</p><ul class="bars" id="a-gender"></ul></div>
+      <div class="card"><p class="label">Pays</p><ul class="bars" id="a-country"></ul></div>
+      <div class="card"><p class="label">Villes</p><ul class="bars" id="a-city"></ul></div>
+    </div>
+    <p class="meta" style="margin-top:var(--space-two)">Répartition calculée sur les abonnés pour lesquels Instagram connaît l'information.</p>
+
+    <div class="card" style="margin-top:var(--space-three)">
+      <p class="label">Interactions sur les 30 derniers jours</p>
+      <div class="kv">
+        <div><p class="meta">J'aime</p><p class="display kv__value" id="k-likes">–</p></div>
+        <div><p class="meta">Commentaires</p><p class="display kv__value" id="k-comments">–</p></div>
+        <div><p class="meta">Partages</p><p class="display kv__value" id="k-shares">–</p></div>
+        <div><p class="meta">Enregistrements</p><p class="display kv__value" id="k-saves">–</p></div>
+        <div><p class="meta">Comptes engagés</p><p class="display kv__value" id="k-engaged">–</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 -->
+  <section aria-labelledby="t-formats">
+    <div class="section__head"><span class="display section__num">03</span><h2 class="display section__title" id="t-formats">Contenus</h2></div>
+    <p class="label" style="margin-bottom:var(--space-three)">Reels les plus vus · 90 derniers jours</p>
+    <div class="reels" id="reels"></div>
+
+    <div class="grid grid--2" style="margin-top:var(--space-five)">
+      <div>
+        <p class="label" style="margin-bottom:var(--space-three)">Formats</p>
+        <ul class="formats" style="grid-template-columns:repeat(2,1fr)">
+          <li class="card"><h3 class="display card__title">Éducatif</h3><p>Expliquer face caméra l'entraînement, le matériel et la nutrition.</p></li>
+          <li class="card"><h3 class="display card__title">Vlog</h3><p>Documenter ses aventures sportives, sans filtre.</p></li>
+          <li class="card"><h3 class="display card__title">Humour</h3><p>Vidéos courtes et reprises de trends.</p></li>
+          <li class="card"><h3 class="display card__title">Inspiration</h3><p>Motiver, sans tomber dans les clichés.</p></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label">Séries</p>
+        <ul class="series">
+          <li><span class="display series__name">Road to 70.3 Worlds</span><span class="meta">La route vers une qualification aux Mondiaux</span></li>
+          <li><span class="display series__name">Free Watts</span><span class="meta">Position sur le vélo, avec Paris Bike Co</span></li>
+          <li><span class="display series__name">Surcôté, sous-côté</span><span class="meta">Le verdict sur le matériel et les pratiques</span></li>
+          <li><span class="display series__name">Transitions</span><span class="meta">Podcast vidéo sur YouTube</span></li>
+        </ul>
+        <p class="meta" style="margin-top:var(--space-three)">Reels · stories · carrousels · UGC et brand content</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section aria-labelledby="t-collab">
+    <div class="section__head"><span class="display section__num">04</span><h2 class="display section__title" id="t-collab">Collaborer</h2></div>
+    <div class="grid grid--3">
+      <div class="card"><p class="label">Vidéo courte</p><h3 class="display card__title" style="margin-top:var(--space-two)">Reel Instagram</h3><p class="display offer__price">Dès 500 €</p></div>
+      <div class="card"><p class="label">Intégration</p><h3 class="display card__title" style="margin-top:var(--space-two)">Stories Instagram</h3><p class="display offer__price">Dès 300 €</p></div>
+      <div class="card"><p class="label">Photos</p><h3 class="display card__title" style="margin-top:var(--space-two)">Carrousel</h3><p class="display offer__price">Dès 300 €</p></div>
+      <div class="card"><p class="label">UGC</p><h3 class="display card__title" style="margin-top:var(--space-two)">Vidéo ads</h3><p class="display offer__price">Dès 900 €</p></div>
+      <div class="card"><p class="label">Présence physique</p><h3 class="display card__title" style="margin-top:var(--space-two)">Événement</h3><p class="display offer__price">Dès 900 €</p></div>
+      <div class="card"><p class="label">Sur mesure</p><h3 class="display card__title" style="margin-top:var(--space-two)">Série ou ambassadeur</h3><p class="meta" style="margin-top:var(--space-three)">Format construit avec la marque, sur plusieurs épisodes ou une saison.</p></div>
+    </div>
+  </section>
+
+  <!-- 05 -->
+  <section aria-labelledby="t-partners">
+    <div class="section__head"><span class="display section__num">05</span><h2 class="display section__title" id="t-partners">Partenaires</h2></div>
+    <div class="grid grid--2">
+      <div class="card">
+        <h3 class="display card__title">Pyrène Performance</h3>
+        <p class="meta">Nutrition sportive · partenaire depuis janvier 2026</p>
+        <p class="label" style="margin-top:var(--space-three)">Reel « Les électrolytes : mode ou nécessité ? »</p>
+        <div class="case">
+          <div><p class="display case__value">28 400</p><p class="meta">vues</p></div>
+          <div><p class="display case__value">1 310</p><p class="meta">j'aime</p></div>
+          <div><p class="display case__value">51</p><p class="meta">commentaires</p></div>
+        </div>
+        <p class="label" style="margin-top:var(--space-three)">Second reel de la collaboration</p>
+        <div class="case">
+          <div><p class="display case__value">34 000</p><p class="meta">vues</p></div>
+          <div><p class="display case__value">870</p><p class="meta">j'aime</p></div>
+          <div><p class="display case__value">32</p><p class="meta">commentaires</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3 class="display card__title">Paris Bike Co</h3>
+        <p class="meta">Vélo · série Free Watts</p>
+        <p style="margin-top:var(--space-three)">Une mini-série éducative sur la position à vélo : cales, cockpit, longueur de manivelles. Chaque épisode répond à une question concrète que se posent les cyclistes et les triathlètes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 -->
+  <section aria-labelledby="t-production">
+    <div class="section__head"><span class="display section__num">06</span><h2 class="display section__title" id="t-production">Production</h2></div>
+    <p class="lead">Un setup professionnel pour produire en autonomie des contenus photo et vidéo, de l'entraînement aux activations de marque, avec la liberté de créer directement sur le terrain.</p>
+    <p class="display" style="font-size:22px;line-height:26px">Sony A7 V · 24–70 mm GM II · Insta360 Go Ultra</p>
+  </section>
+
+  <!-- 07 -->
+  <section aria-labelledby="t-season">
+    <div class="section__head"><span class="display section__num">07</span><h2 class="display section__title" id="t-season">Saison 2027 &amp; projets</h2></div>
+    <div class="grid grid--2">
+      <div>
+        <p class="lead" style="margin-bottom:var(--space-three)">Objectif 2027 : décrocher une qualification pour les Championnats du monde Ironman 70.3, avec une série qui suit toute la préparation.</p>
+        <div class="race"><p class="display race__name">Ironman Aix-en-Provence</p><span class="tag"><span>70.3</span></span></div>
+        <div class="race"><p class="display race__name">Ironman Agadir</p><span class="tag"><span>70.3</span></span></div>
+      </div>
+      <div class="card">
+        <p class="label">Projet</p>
+        <h3 class="display card__title" style="margin-top:var(--space-two);font-size:28px;line-height:28px">WattsUp</h3>
+        <p>Antonin construit WattsUp, l'app sociale des courses d'endurance : on y suit les courses de ses amis (trail, route, triathlon, Hyrox), on s'inscrit ensemble, on s'encourage le jour J et on garde ses records.</p>
+        <p style="margin-top:var(--space-three)">Une collaboration peut aussi passer par l'app, auprès de coureurs qui préparent leurs prochaines courses.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08 -->
+  <section aria-labelledby="t-contact">
+    <div class="contact">
+      <div>
+        <h2 class="display contact__title" id="t-contact">Travaillons ensemble</h2>
+        <p class="meta"><a href="mailto:contact@antoningoudet.com">contact@antoningoudet.com</a> · <a href="https://www.instagram.com/antonin_gdt/" target="_blank" rel="noopener">@antonin_gdt</a></p>
+      </div>
+      <a class="button button--secondary" href="mailto:contact@antoningoudet.com?subject=Collaboration%20avec%20%40antonin_gdt">Écrire à Antonin</a>
+    </div>
+  </section>
+
+  <footer>
+    <p class="meta" id="footer-updated">Statistiques Instagram issues de l'API Meta, mises à jour chaque jour.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var nf = new Intl.NumberFormat('fr-FR');
+  var compact = new Intl.NumberFormat('fr-FR', { notation: 'compact', maximumFractionDigits: 1 });
+  var pctFmt = new Intl.NumberFormat('fr-FR', { style: 'percent', maximumFractionDigits: 1 });
+  var regions = (Intl.DisplayNames ? new Intl.DisplayNames(['fr'], { type: 'region' }) : null);
+
+  function $(id) { return document.getElementById(id); }
+  function setText(id, value) { var el = $(id); if (el) el.textContent = value; }
+  function sum(list) { return list.reduce(function (a, b) { return a + b; }, 0); }
+
+  function renderBars(listId, rows) {
+    var ul = $(listId);
+    if (!ul) return;
+    ul.innerHTML = '';
+    var total = sum(rows.map(function (r) { return r.value; }));
+    var max = Math.max.apply(null, rows.map(function (r) { return r.value; }));
+    rows.forEach(function (r) {
+      var share = total ? r.value / total : 0;
+      var li = document.createElement('li');
+      li.className = 'bar';
+      li.title = r.name + ' : ' + pctFmt.format(share) + ' (' + nf.format(r.value) + ' abonnés)';
+      li.setAttribute('aria-label', li.title);
+      li.innerHTML =
+        '<span class="bar__name"></span>' +
+        '<span class="bar__track"><span class="bar__fill" style="width:' + (max ? (r.value / max) * 100 : 0) + '%;display:block"></span></span>' +
+        '<span class="bar__value"></span>';
+      li.querySelector('.bar__name').textContent = r.name;
+      li.querySelector('.bar__value').textContent = pctFmt.format(share);
+      ul.appendChild(li);
+    });
+  }
+
+  function topWithOthers(results, n, label) {
+    var sorted = results.slice().sort(function (a, b) { return b.value - a.value; });
+    var top = sorted.slice(0, n);
+    var rest = sum(sorted.slice(n).map(function (r) { return r.value; }));
+    var rows = top.map(function (r) { return { name: label(r.dimension_values[0]), value: r.value }; });
+    if (rest > 0) rows.push({ name: 'Autres', value: rest });
+    return rows;
+  }
+
+  function audienceOf(stats, key) {
+    var block = (stats.audience || []).find(function (a) { return a.breakdown === key; });
+    return block ? block.results : [];
+  }
+
+  function render(stats) {
+    var p = stats.profile || {};
+    var a = stats.account_30d || {};
+    var reels = stats.reels_90d || [];
+
+    if (p.picture_url) {
+      var img = document.createElement('img');
+      img.className = 'avatar';
+      img.alt = 'Photo de profil de ' + (p.name || 'Antonin Goudet');
+      img.src = p.picture_url;
+      img.onload = function () { var slot = $('avatar-slot'); slot.innerHTML = ''; slot.appendChild(img); };
+    }
+
+    setText('s-followers', p.followers != null ? compact.format(p.followers) : '–');
+    setText('s-views', a.views != null ? compact.format(a.views) : '–');
+    setText('s-reach', a.reach != null ? compact.format(a.reach) : '–');
+    setText('s-engagement', (a.interactions != null && a.reach) ? pctFmt.format(a.interactions / a.reach) : '–');
+
+    if (reels.length) {
+      var avg = sum(reels.map(function (r) { return r.views || 0; })) / reels.length;
+      setText('s-avg-views', compact.format(Math.round(avg)));
+      setText('s-avg-views-hint', reels.length + ' reels publiés sur les 90 derniers jours');
+    }
+
+    // Évolution des abonnés : affichée dès qu'on a 28 jours d'historique
+    var hist = stats.followers_history || [];
+    if (hist.length > 1) {
+      var last = hist[hist.length - 1];
+      var limit = new Date(last.date); limit.setDate(limit.getDate() - 28);
+      var ref = hist.filter(function (h) { return new Date(h.date) <= limit; }).pop();
+      if (ref) {
+        var delta = last.followers - ref.followers;
+        setText('s-followers-hint', (delta >= 0 ? '+' : '−') + nf.format(Math.abs(delta)) + ' depuis le ' + new Date(ref.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' }));
+      }
+    }
+
+    setText('k-likes', a.likes != null ? compact.format(a.likes) : '–');
+    setText('k-comments', a.comments != null ? compact.format(a.comments) : '–');
+    setText('k-shares', a.shares != null ? compact.format(a.shares) : '–');
+    setText('k-saves', a.saves != null ? compact.format(a.saves) : '–');
+    setText('k-engaged', a.accounts_engaged != null ? compact.format(a.accounts_engaged) : '–');
+
+    var age = audienceOf(stats, 'age').map(function (r) { return { name: r.dimension_values[0] + ' ans', value: r.value }; });
+    renderBars('a-age', age);
+    var genderNames = { F: 'Femmes', M: 'Hommes', U: 'Non renseigné' };
+    var gender = audienceOf(stats, 'gender').slice().sort(function (x, y) { return y.value - x.value; })
+      .map(function (r) { return { name: genderNames[r.dimension_values[0]] || r.dimension_values[0], value: r.value }; });
+    renderBars('a-gender', gender);
+    renderBars('a-country', topWithOthers(audienceOf(stats, 'country'), 5, function (code) {
+      try { return regions ? regions.of(code) : code; } catch (e) { return code; }
+    }));
+    renderBars('a-city', topWithOthers(audienceOf(stats, 'city'), 5, function (c) { return c.split(',')[0]; }));
+
+    var grid = $('reels');
+    grid.innerHTML = '';
+    reels.slice(0, 6).forEach(function (r) {
+      var link = document.createElement('a');
+      link.className = 'reel';
+      link.href = r.permalink;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      var caption = (r.caption || '').split('\n')[0];
+      link.innerHTML =
+        '<img class="reel__thumb" loading="lazy" alt="">' +
+        '<p class="display reel__views"></p>' +
+        '<p class="reel__meta"></p>' +
+        '<p class="reel__caption"></p>';
+      var thumb = link.querySelector('.reel__thumb');
+      thumb.src = r.thumbnail_url;
+      thumb.alt = caption ? 'Reel : ' + caption : 'Reel Instagram';
+      link.querySelector('.reel__views').textContent = compact.format(r.views) + ' vues';
+      link.querySelector('.reel__meta').textContent = compact.format(r.likes) + ' j\'aime · ' + compact.format(r.shares) + ' partages';
+      link.querySelector('.reel__caption').textContent = caption;
+      grid.appendChild(link);
+    });
+
+    if (stats.updated_at) {
+      var d = new Date(stats.updated_at).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+      setText('updated', 'Statistiques Instagram mises à jour le ' + d + '. Les chiffres sur 30 jours couvrent les 30 jours précédents.');
+      setText('footer-updated', 'Statistiques Instagram issues de l\'API Meta, mises à jour chaque jour. Dernière mise à jour : ' + d + '.');
+    }
+  }
+
+  fetch('data/stats.json', { cache: 'no-store' })
+    .then(function (res) { return res.json(); })
+    .then(function (stats) { if (stats && stats.profile) render(stats); })
+    .catch(function () { setText('updated', 'Statistiques momentanément indisponibles.'); });
+})();
+</script>
+</body>
+</html>

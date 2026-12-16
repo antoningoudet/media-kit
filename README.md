@@ -8,9 +8,10 @@ Kit média en ligne d'Antonin Goudet, avec les stats Instagram mises à jour aut
 
 Les textes du kit (valeurs, formats, tarifs, partenaires) sont directement dans `index.html`.
 
-## Version anglaise
+## Version anglaise — `/en/`
 
-- La langue suit le navigateur : `fr*` → français, toute autre langue → anglais (nombres et dates au format de la locale, ex. en-GB / en-US).
-- Sélecteur FR / EN dans l'en-tête ; `?lang=en` ou `?lang=fr` force la langue (lien à envoyer à une marque) et le choix est mémorisé.
-- Traductions : dictionnaire `EN` (texte français → anglais) dans le premier `<script>` de `index.html`. Si tu modifies un texte français, mets à jour sa clé dans ce dictionnaire, sinon il restera en français dans la version anglaise.
+- `en/index.html` est généré au déploiement par `tools/build_en.py` (pas versionné) : textes traduits dans le HTML, donc aperçus de lien en anglais.
+- La racine `/` redirige vers `/en/` si le navigateur n'est pas en français ; `/en/` reste toujours en anglais (lien à envoyer aux marques). Le sélecteur FR / EN mémorise le choix.
+- Nombres et dates au format de la locale du navigateur (en-GB, en-US…).
+- Traductions : dictionnaire `EN` (texte français → anglais) dans le premier `<script>` de `index.html`. Si tu modifies un texte français, mets à jour sa clé, sinon il restera en français sur `/en/`.
 - Les légendes des reels Instagram et les noms de séries restent en français.

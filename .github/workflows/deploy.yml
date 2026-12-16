@@ -23,6 +23,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Version anglaise (/en/)
+        run: python3 tools/build_en.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: '.'

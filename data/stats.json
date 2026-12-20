@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-19T06:47:42.359+01:00",
+  "updated_at": "2026-12-20T06:47:44.284+01:00",
   "profile": {
     "username": "antonin_gdt",
     "name": "Antonin Goudet",
     "biography": "Comme un pro, sans le niveau 🤫\n🏥→🏆 Du bloc aux Mondiaux Ironman 70.3\n✨ Tips triathlon chaque semaine\n@pyrene_lab @parisbikeco",
-    "followers": 12889,
+    "followers": 12888,
     "follows": 734,
     "media_count": 258,
-    "picture_url": "https://scontent-fra3-1.xx.fbcdn.net/v/t51.82787-15/847884749_18636367117032054_6115870908080214801_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=-SGdyw3cdvQQ7kNvwFkMZT4&_nc_oc=AdrA2TeMExUphcRMobOUjqyO4gVzRIhDSR9RzPGPzmefOCsl_0TtlzgUp5fXMwhim7M&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=3MrKiJwbuyDReJtGoclmSg&oh=00_AQWG25MRnaRbet7LBPhU3__cpUlVaUmuvHNY6aI2gVJq3w&oe=6B2BEA88",
+    "picture_url": "https://scontent-fra3-1.xx.fbcdn.net/v/t51.82787-15/847884749_18636367117032054_6115870908080214801_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=7d201b&_nc_ohc=EP31JXrfOWMQ7kNvwFRIdp1&_nc_oc=AdpF0m_tk4BoyGlAEY6NkIqp8QsCeL40s_FbruOQ-3rjOdYUFkjtC8BZYEbQpT3uROs&_nc_zt=23&_nc_ht=scontent-fra3-1.xx&edm=AJ-jyNUEAAAA&_nc_gid=FaR1btPdevntS0yzNxInYw&oh=00_AQXyaCtedeMBNDgICEZCBVtzSAVmH2JaiA8-4fGHpWcXCw&oe=6B2D3C08",
     "website": "https://linktr.ee/antoningdt"
   },
   "account_30d": {
-    "views": 1697938,
-    "reach": 523583,
-    "interactions": 56648,
-    "accounts_engaged": 34833,
-    "likes": 40782,
-    "comments": 646,
-    "shares": 11101,
-    "saves": 2475
+    "views": 1648035,
+    "reach": 513585,
+    "interactions": 51706,
+    "accounts_engaged": 32698,
+    "likes": 38249,
+    "comments": 600,
+    "shares": 8823,
+    "saves": 2426
   },
   "audience": [
     {
@@ -28,19 +28,19 @@
           "dimension_values": [
             "13-17"
           ],
-          "value": 468
+          "value": 467
         },
         {
           "dimension_values": [
             "18-24"
           ],
-          "value": 1625
+          "value": 1622
         },
         {
           "dimension_values": [
             "25-34"
           ],
-          "value": 5687
+          "value": 5682
         },
         {
           "dimension_values": [
@@ -64,7 +64,7 @@
           "dimension_values": [
             "65+"
           ],
-          "value": 216
+          "value": 218
         }
       ]
     },
@@ -75,19 +75,19 @@
           "dimension_values": [
             "F"
           ],
-          "value": 1981
+          "value": 1979
         },
         {
           "dimension_values": [
             "M"
           ],
-          "value": 8325
+          "value": 8327
         },
         {
           "dimension_values": [
             "U"
           ],
-          "value": 2572
+          "value": 2565
         }
       ]
     },
@@ -105,12 +105,6 @@
             "DE"
           ],
           "value": 89
-        },
-        {
-          "dimension_values": [
-            "TW"
-          ],
-          "value": 7
         },
         {
           "dimension_values": [
@@ -146,7 +140,7 @@
           "dimension_values": [
             "FR"
           ],
-          "value": 9918
+          "value": 9912
         },
         {
           "dimension_values": [
@@ -170,7 +164,7 @@
           "dimension_values": [
             "ID"
           ],
-          "value": 9
+          "value": 8
         },
         {
           "dimension_values": [
@@ -200,7 +194,7 @@
           "dimension_values": [
             "CA"
           ],
-          "value": 240
+          "value": 239
         },
         {
           "dimension_values": [
@@ -296,7 +290,7 @@
           "dimension_values": [
             "ES"
           ],
-          "value": 93
+          "value": 94
         },
         {
           "dimension_values": [
@@ -339,6 +333,12 @@
             "PF"
           ],
           "value": 10
+        },
+        {
+          "dimension_values": [
+            "VN"
+          ],
+          "value": 7
         },
         {
           "dimension_values": [
@@ -469,7 +469,7 @@
           "dimension_values": [
             "Paris, Île-de-France"
           ],
-          "value": 1149
+          "value": 1146
         },
         {
           "dimension_values": [
@@ -517,7 +517,7 @@
           "dimension_values": [
             "Villeurbanne, Rhône-Alpes"
           ],
-          "value": 28
+          "value": 29
         },
         {
           "dimension_values": [
@@ -595,7 +595,7 @@
           "dimension_values": [
             "Réunion, Réunion"
           ],
-          "value": 107
+          "value": 108
         },
         {
           "dimension_values": [
@@ -646,175 +646,175 @@
     {
       "id": "18654465826047433",
       "permalink": "https://www.instagram.com/reel/DgnEFXhhkP4/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/945418594_2210646312860039_6499355223332944360_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2sqgVJaDhBUQ7kNvwEmN09G&_nc_oc=AdrfmEQ2bWZ5l0uDuaXVUsnc5yYwyTP8ar35RymHE1mbkWetUdIP-Bul0XCirNjrkzM&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJrGx54gQqszZU3HFh2BL40jQ5ZMsV1PyA1GDx0CeYhm0bN6ZxruI4b8PLaiubUBTtop5ijKIvelA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUAzq336UIZI0g3BSBraB_A2oesIwTcrVbZkSRY7no78A&oe=6B2BF6E9",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/945418594_2210646312860039_6499355223332944360_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2sqgVJaDhBUQ7kNvwEmN09G&_nc_oc=AdrfmEQ2bWZ5l0uDuaXVUsnc5yYwyTP8ar35RymHE1mbkWetUdIP-Bul0XCirNjrkzM&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQL3s6OZWD8q4B5p_LCUYRUT8IFxfMs1dv0Onrc8SSrNhmQrK7aL80xIzO36VFMIym-22YIvFSMyfQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVyN2Ej7sUdGdEcOktknu5ZfK01QxGElt32HmU9rxcf6Q&oe=6B2D4869",
       "caption": "En même temps il les ferment beaucoup trop tôt. \nC’est ok tant qu’on la remet bien après (sans couper le câble 🤣)\n\n@10kmdelatoureiffel \n#10ktoureiffel #race #run #humour",
       "timestamp": "2026-12-06T14:27:04+0000",
-      "views": 329280,
-      "reach": 213875,
-      "likes": 2414,
+      "views": 330211,
+      "reach": 215083,
+      "likes": 2427,
       "comments": 32,
       "shares": 508,
       "saves": 61,
-      "interactions": 3041,
-      "avg_watch_time_ms": 11818
+      "interactions": 3054,
+      "avg_watch_time_ms": 11824
     },
     {
       "id": "17888438082684402",
       "permalink": "https://www.instagram.com/reel/DeKWTo2pV50/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/839225714_18633903511032054_1356254406030268089_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Gmb2wtv_XiwQ7kNvwG6zMrs&_nc_oc=Adp79eBbrSn9LJ3mWj-c93ISVVvF600spUTQmcXKBUOFqrLQ88DnBF4RuK9rssDuD5M&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQLymxQ07MPztuwIDVW0GTFguG5NYkuncTcVU3uePY47mg6uOFrNcT765iUaxlSUvnRs2hgFS8dpeA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWH-NsoplQCJidZgUzLJTpdvKo78s7cqzNSBae778cuug&oe=6B2BF0E5",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/839225714_18633903511032054_1356254406030268089_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Gmb2wtv_XiwQ7kNvwG6zMrs&_nc_oc=Adp79eBbrSn9LJ3mWj-c93ISVVvF600spUTQmcXKBUOFqrLQ88DnBF4RuK9rssDuD5M&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLmLOo3MBYNjXbeyWFY91lT76HhXu7AKY-Qdi2BduLaFHCPzUkq_h3YzeTdHVmb7ogIH7aZGheZJA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVM7Uycyi6C8ZyM-wkIFi4nRjjHWgMtYU7i-z6FXQgang&oe=6B2D4265",
       "caption": "Bien entendu, gloire au Triban, même avec ses roues. C’est grâce à lui que tout a commencé…\n\nMerci @hugo.conseil.tri pour la trend 😜😜\n\n#triathlon #cycling #wheels #humour",
       "timestamp": "2026-10-06T17:44:36+0000",
-      "views": 251975,
+      "views": 252007,
       "reach": 167135,
-      "likes": 9103,
+      "likes": 9104,
       "comments": 51,
       "shares": 3142,
       "saves": 147,
-      "interactions": 12545,
+      "interactions": 12546,
       "avg_watch_time_ms": 10562
     },
     {
       "id": "18156844675503917",
       "permalink": "https://www.instagram.com/reel/Dg79uo4tbLz/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/966320705_18657754891032054_5125793182257133491_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Kdz1mD52TyIQ7kNvwFqdgOy&_nc_oc=AdojvFW0zzkeIMeAhYn-rMqfwZFcgmcAr4GkA16-Zf0L8P2_d5Di595fvcPiiv0EyPw&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQL3Dix23eXDf7qvntM61Lv7PETWT16D0UJ3Ji7ODoaClNTNawE1d0miWy54ZizkcOFxBOb5ki8xpQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWszbVOk7JCBQRofT4wdhBIXbTREw61qwGLFeedbyqB8w&oe=6B2C082D",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/966320705_18657754891032054_5125793182257133491_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Pvnt4wMBeSkQ7kNvwEzARRr&_nc_oc=AdrGGvatw1jIWgLNGQUmhdYRRkfW9gYX7vi6KjSNqU5QPu2aLnCHWAmLDShNjlLKKeA&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQL09Wej3ILDv77PJX5eGc_ALViIoLE5_2U1T9BGg7xJz2qli4fa2nIxIE1YASFyvmGvlIHCP8g-cg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXrAR_zXs5Np3uqpg4_mGPmo-J4_u_jQ9y59ku5fz57zw&oe=6B2D59AD",
       "caption": "Vous êtes où dans la matrice vous ? \nSi t’as réussi à se rapprocher du centre, viens en DM stp 🤣\n\n#triathlon #humour #girlfriend #vo2",
       "timestamp": "2026-12-14T17:14:17+0000",
-      "views": 189750,
-      "reach": 116959,
-      "likes": 4134,
+      "views": 192758,
+      "reach": 118519,
+      "likes": 4208,
       "comments": 59,
-      "shares": 1968,
-      "saves": 274,
-      "interactions": 6528,
-      "avg_watch_time_ms": 10618
+      "shares": 1995,
+      "saves": 282,
+      "interactions": 6638,
+      "avg_watch_time_ms": 10611
     },
     {
       "id": "18047366399836526",
       "permalink": "https://www.instagram.com/reel/DgAZ-TvJnne/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/921955877_18650999200032054_6826740639374424792_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8MxwtSYPg8sQ7kNvwHVMxCW&_nc_oc=AdouiDN75IpOU25O8U8FLFmKllmYOkzsP9PPosg_aleg9PHPT7m0foRNoDnNSFRrXs8&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQL6i3djjFpL2wmMyilDQi7J2aja5ZRbBhuRRE4TpqqgXcIGY9uzrV2T82aXXO46wF2oz46cQVo7Mg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQU07sWRjxbD0COJu4L9xQ6CkyzPJogiLVHvFJ3ltaPkUQ&oe=6B2C0255",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/921955877_18650999200032054_6826740639374424792_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=oVXAyyybBWQQ7kNvwHwG9eq&_nc_oc=Adp8AqMO8rapoX1NaPTRH9OUcYT8ZlkU0cCG5PEY7OB6Qvx5RGNHujnzQwlTfcwNEes&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQIFL92LhbJZd_8zqAap_Kyc3Q4LvaTF5Byo-AQPvvqz8EvMLWuvONFFu56_c3z87C9LX9jbCB4H5Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUmLp21NC_23Y2H2xjTNVBHVaoXNscfk7pJOM6XR1ZXOw&oe=6B2D53D5",
       "caption": "Tout mais pas ÇA\n\n#triathlon #cycling #humour",
       "timestamp": "2026-11-21T14:07:34+0000",
-      "views": 144315,
-      "reach": 82088,
-      "likes": 7660,
-      "comments": 44,
-      "shares": 1155,
-      "saves": 196,
-      "interactions": 9411,
-      "avg_watch_time_ms": 12863
+      "views": 144755,
+      "reach": 82193,
+      "likes": 7684,
+      "comments": 45,
+      "shares": 1156,
+      "saves": 198,
+      "interactions": 9439,
+      "avg_watch_time_ms": 12869
     },
     {
       "id": "18126337699902846",
       "permalink": "https://www.instagram.com/reel/Df7amAzNaeY/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/918032849_18649652890032054_6238677147108363201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=c2o83eJDhzUQ7kNvwHyY1RO&_nc_oc=Adqt3Qa_iIMoqTpHZkLVky8XZoPrR1t-1i30Dntj2JNifQi_OHJNstbG2-4U_lmQZ1w&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJ7LcUhyo06xMT39SWsPaTqlBuyHo7XxXQ0lxC42olJsLuDSlKs5QZ9MWcLofs3__1Yj4HCrVgjTw&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWo2yGMa1ht7LYmaJZyyp3ExU5IHVfRPg292bn1q0Nb0g&oe=6B2BF8F3",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/918032849_18649652890032054_6238677147108363201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=c2o83eJDhzUQ7kNvwHyY1RO&_nc_oc=Adqt3Qa_iIMoqTpHZkLVky8XZoPrR1t-1i30Dntj2JNifQi_OHJNstbG2-4U_lmQZ1w&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKZ8FTd1kDTyZB84jHKhQTHht-qSRxrRmohrmv9aNWizKCpk24KxPh2q4zXXdHWJZWKiPh1hRwFXQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWQ8DtjklvMqzVDyRHyIwMG0BezSOTmgZMomxrnuc1TcA&oe=6B2D4A73",
       "caption": "C’était ça ou le navigo. \nJe pense que j’ai misé sur le bon cheval\n\n#triathlon #humour #cycling",
       "timestamp": "2026-11-19T15:37:20+0000",
-      "views": 131408,
-      "reach": 99621,
-      "likes": 7154,
-      "comments": 63,
-      "shares": 5849,
-      "saves": 174,
-      "interactions": 13336,
-      "avg_watch_time_ms": 10459
+      "views": 133412,
+      "reach": 101136,
+      "likes": 7264,
+      "comments": 64,
+      "shares": 5913,
+      "saves": 177,
+      "interactions": 13514,
+      "avg_watch_time_ms": 10456
     },
     {
       "id": "18082507667410381",
       "permalink": "https://www.instagram.com/reel/Dgfpsd7tG3d/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/939592086_18653807782032054_1399729151822331121_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=z_GoSzlUTv4Q7kNvwGEBEVP&_nc_oc=AdrBVAogVwr1JWmz9nDM0nRzRPoS5mjpS5MR3VyfY9gXIFXI99c_cn86trogyww3VjQ&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQI-nLMsrEPry_dov3bXLPackPbhowq7d1mCKdB-PBa4fhieZLCjswzsF3Hs7Ch2ASAEX4zcVwiJ_Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWkmNujfni-20GAHQ7BT7tb_XkMRjhiXn52fuIt9dnAHg&oe=6B2BD2D2",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/939592086_18653807782032054_1399729151822331121_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=z_GoSzlUTv4Q7kNvwGEBEVP&_nc_oc=AdrBVAogVwr1JWmz9nDM0nRzRPoS5mjpS5MR3VyfY9gXIFXI99c_cn86trogyww3VjQ&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQINJ2CkNrnpbbEjEH11MPsKbfzb6p4kLQiLC__grauimVfziDTSghsaq25UEeUBwI3yzOpfRsGB_Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWzE09VOUNUfFVpzTwkLzuUiN5--ysXUXYIyAtSjsFCfA&oe=6B2D2452",
       "caption": "Faut bien justifier les études, quand tout ce qu’on aime dans la vie d’adulte, c’est tourner les jambes 🤔\n\n#cycling #engineer #humour #training",
       "timestamp": "2026-12-03T17:20:47+0000",
-      "views": 80584,
+      "views": 80715,
       "reach": 52375,
-      "likes": 3183,
+      "likes": 3191,
       "comments": 11,
       "shares": 224,
       "saves": 92,
-      "interactions": 3529,
-      "avg_watch_time_ms": 12638
+      "interactions": 3537,
+      "avg_watch_time_ms": 12637
     },
     {
       "id": "17980897055935855",
       "permalink": "https://www.instagram.com/reel/DgseVNfRjFp/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/947666883_18655045771032054_4939543374419907940_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Kovi6lZYXv8Q7kNvwGmUGoX&_nc_oc=AdrtjyTI-xRuA8196MAlsxF8DeEfbcNBukVoNQDg0TAt7RpCcW-JdFuapx4cuPjMx48&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQI992BYk-uhJLYaPnSAQTxn6wm0ds65EiIks55YPd4DfpQD22fnjEM3Y5dqz1ssjfpzIVwjD_l9Jw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUGvTg8KvfPsWEnX1dDGSGFHYMdaQwslBxTaNPjQiOuVg&oe=6B2BE614",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/947666883_18655045771032054_4939543374419907940_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=Kovi6lZYXv8Q7kNvwGmUGoX&_nc_oc=AdrtjyTI-xRuA8196MAlsxF8DeEfbcNBukVoNQDg0TAt7RpCcW-JdFuapx4cuPjMx48&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJSNgYWsQbb8f2JPJ3P-2bwXfdc9bfauHKysG1lFAozf8JE-seHkOQeu6PTu7EUpM_xwgCMt1L-rw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXmeMxxcswwZ2smZwJzQXzsZdEBxpCOhSUTNCLbK52Srw&oe=6B2D3794",
       "caption": "Abonne-toi pour plus de tips !\n\n#triathlon #velo #tip #tuto",
       "timestamp": "2026-12-08T16:51:58+0000",
-      "views": 51702,
-      "reach": 44830,
-      "likes": 1026,
+      "views": 52029,
+      "reach": 44914,
+      "likes": 1032,
       "comments": 2,
-      "shares": 205,
-      "saves": 683,
-      "interactions": 1925,
-      "avg_watch_time_ms": 17402
+      "shares": 206,
+      "saves": 687,
+      "interactions": 1936,
+      "avg_watch_time_ms": 17382
     },
     {
       "id": "18054244751593024",
       "permalink": "https://www.instagram.com/reel/Der1xYRJdrJ/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/858257440_18638618548032054_8486599115870426007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6MgjK0i8r4kQ7kNvwG40yPO&_nc_oc=Adp7i6sZoA78uURnnz7kQmVXhfdDBobY9yHNkp38LS2g8b4jmr0ru4fZRZGGF44QRTM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJtOClEZC3VfRSNglUHNknhzHh80bY5wReDXVbyRiOw32WgdN8YWdgFXCWpJiYxs0ueaJhoNpC5uA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXxweSzlW0P59wXIvvsBwSUU_BPMpMX9ELKjra6Nu2WzQ&oe=6B2BF689",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/858257440_18638618548032054_8486599115870426007_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6MgjK0i8r4kQ7kNvwG40yPO&_nc_oc=Adp7i6sZoA78uURnnz7kQmVXhfdDBobY9yHNkp38LS2g8b4jmr0ru4fZRZGGF44QRTM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQI2hA-FpA9vjjxvecJh7jWdEDCoeuA9yL0Mfqhmi_32cmiXP3skTCrTzFvUjMYSKdFbVl_FbE2-Eg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXewVHFeyqOZZuUb4lwvYe7irDIiQmRinEZL8ks3YMdvA&oe=6B2D4809",
       "caption": "Encore des watts gratuits ! Conseil made in @parisbikeco. Testé et approuvé. Vous en pensez quoi ? 👀\n\n#cycling #bikefit #triathlon #cockpit",
       "timestamp": "2026-10-19T17:55:39+0000",
-      "views": 42022,
+      "views": 42028,
       "reach": 33052,
       "likes": 1780,
       "comments": 19,
       "shares": 282,
       "saves": 835,
       "interactions": 2939,
-      "avg_watch_time_ms": 22330
+      "avg_watch_time_ms": 22332
     },
     {
       "id": "18094932764230151",
       "permalink": "https://www.instagram.com/reel/Df-NAxQpzcK/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/914587823_29399485206371963_8884358396661368399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NOAvKu_bD_8Q7kNvwGSljEV&_nc_oc=AdqwyHMBRSEFUnlK7Nhdk92SE2hpZeZdy6FmeUbDJV_bMtW6-chI1t3O0u4U3uUkA88&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJ34jgux-0AYq0bd1PcfoTnwis8v110xjTgLD6-AQcBcfbtsFSQVzG5gLk-0fG-KNZGkGcOldZDPA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXUQ_Az-1oKVzENjnCnqGT4L8YbfiLEm4R_cTbrf9DE1A&oe=6B2BFF49",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/914587823_29399485206371963_8884358396661368399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NOAvKu_bD_8Q7kNvwGSljEV&_nc_oc=AdqwyHMBRSEFUnlK7Nhdk92SE2hpZeZdy6FmeUbDJV_bMtW6-chI1t3O0u4U3uUkA88&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJP23tinhQvEjxhTf63EfcL5fIV-BMFlEJC7Oxi0V9heKFPjOOlVuapNky1moHKhkHlZuyWV8HZow&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWFDkjRIcPmoUAVIBGG43daB0wa2T3aVGpdMv2b4Jn_iQ&oe=6B2D50C9",
       "caption": "Alors quelle taille de manivelle la team ?? \n\n#triathlon #cycling #athlete #tips",
       "timestamp": "2026-11-20T17:35:34+0000",
-      "views": 37493,
-      "reach": 29944,
-      "likes": 948,
+      "views": 37522,
+      "reach": 30027,
+      "likes": 949,
       "comments": 42,
       "shares": 257,
-      "saves": 262,
-      "interactions": 1516,
-      "avg_watch_time_ms": 25946
+      "saves": 263,
+      "interactions": 1518,
+      "avg_watch_time_ms": 25944
     },
     {
       "id": "18110270936369146",
       "permalink": "https://www.instagram.com/reel/Dg75bMKtshB/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/966320964_18657743962032054_7321213658341460018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lFPFimZks9YQ7kNvwHAtwNl&_nc_oc=Ado-YXlUMfBBNNumLF0MaHc8SXB5hBmHagxygVkgrNBZHNdzf7rpHn_HHtGMPkwDoxw&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQKILRhlPz5iILoRBiycoJWMVWCo2dkCsgbGN9aO7XxLsHdkbE4sE8WkT6C963NuC4twqVe9W-IrKQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVu_aGQttVgD5LzmCrVg0FXi619AnzGXZtmbu559pcb1Q&oe=6B2BDC82",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/966320964_18657743962032054_7321213658341460018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=iMG1T86E9XYQ7kNvwFmd-zO&_nc_oc=AdrIUfK5Vgx6tXEfsSqjeYPaqjApnLvqB4ol11XnRX1bA3Bz1tsssxv6gBr_SIupOqc&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJRjLZ2ogozZIfNNn3w-0NHsgvWrM5LXaGiLjncVbwV0xICG4HeVGS1qE1zCic6gL63lTgmYN0dUA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWiPj3ApVgdLp7ho67UTJyXLKkhG0KLtDE1rHRy5NA06Q&oe=6B2D2E02",
       "caption": "L’astuce ultime pour ne plus jamais crever !!\n\n#tip #tubeless #velo #crevaison",
       "timestamp": "2026-12-14T16:37:39+0000",
-      "views": 33454,
-      "reach": 29426,
-      "likes": 299,
+      "views": 34595,
+      "reach": 30081,
+      "likes": 306,
       "comments": 10,
-      "shares": 100,
-      "saves": 109,
-      "interactions": 522,
-      "avg_watch_time_ms": 17993
+      "shares": 101,
+      "saves": 111,
+      "interactions": 532,
+      "avg_watch_time_ms": 18053
     },
     {
       "id": "18109470095223118",
       "permalink": "https://www.instagram.com/reel/DgNlshGN5th/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.71878-15/934422723_1158598709962604_2189935279074842837_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=btCaI0YcLgYQ7kNvwFZNbBR&_nc_oc=AdoaOEOFgQ2UD5NlOuC1Il2qgVE65m5Wt9rb0TuheTtSPQ7UHTnnNJAzypraCpj5hgM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJGp1cLtjjNOfJMBuK8ll2ObjZH2Qy9DEHuRVjx2knSGoNqbtgzoPiPMgIonceTp8u-KqKCKY3XWg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVW5jOpJYBiozjSEWBWFu8TkbH72z7RcMH6t7UBmOdQBw&oe=6B2BF89E",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.71878-15/934422723_1158598709962604_2189935279074842837_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=btCaI0YcLgYQ7kNvwFZNbBR&_nc_oc=AdoaOEOFgQ2UD5NlOuC1Il2qgVE65m5Wt9rb0TuheTtSPQ7UHTnnNJAzypraCpj5hgM&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKTxMPnW_jMV9BcxLjNim4Uv09Snkuws9s0xQFFIDKSHcCtCrW42xnFMX95JpIW4Wxi0zGNHOr_7g&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW4uoTNljIj15a57HyuEwbHy52Sf35HBPq5LXfZn9bsGg&oe=6B2D4A1E",
       "caption": "Le premier épisode de mon podcast Transitions est sorti sur YouTube !!!\n\nLien dans ma bio\n\nPremière vidéo de ma chaîne et pour l’occasion j’ai reçu l’incroyable @evaamarsac ! On a abordé pas mal de sujets de la vie d’une pro à la place de la femme dans le sport d’endurance aujourd’hui. C’était trop intéressant j’espère que vous en penserez tout autant !\n\n#triathlon #podcast #pro #athlete",
       "timestamp": "2026-11-26T17:01:59+0000",
-      "views": 31770,
-      "reach": 21275,
-      "likes": 777,
+      "views": 31857,
+      "reach": 21344,
+      "likes": 780,
       "comments": 19,
       "shares": 28,
       "saves": 35,
-      "interactions": 866,
-      "avg_watch_time_ms": 31834
+      "interactions": 869,
+      "avg_watch_time_ms": 31857
     },
     {
       "id": "18373372342211477",
       "permalink": "https://www.instagram.com/reel/DeFFl7wJMqh/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/836248273_18633220363032054_3645626385374178651_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GZxtXyriNDcQ7kNvwH1qq1F&_nc_oc=AdoF5-o-pB06z68L8cwS_bh0PdswslsrDB6SI-FJEdw4LmU21t8FM2ZDv3ng2NbOuo4&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQLZnpm9OTxFjuZjFQB_GFDBJTg-X4j5F8NRSn5Cm4a5GvRp0X-l0B3Hm6EHL6a0BzMHSgXTzracxA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUsRcxaG8Sn19pVNvPOfayvn_08seFSWQdIUL45uuWFyw&oe=6B2BFB25",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/836248273_18633220363032054_3645626385374178651_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GZxtXyriNDcQ7kNvwH1qq1F&_nc_oc=AdoF5-o-pB06z68L8cwS_bh0PdswslsrDB6SI-FJEdw4LmU21t8FM2ZDv3ng2NbOuo4&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLcVnRMAQANZt0zvGG_Tz4Vi-LHnNJjylyY5sBFP7AfjD2RjJCfNerGYpnK2iXCqCQuP05BSbhI2g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWRxXDwM5GUjgqiCM_Qu81OBd-twubjN821FDUBfDBQLQ&oe=6B2D4CA5",
       "caption": "Sous home trainer et fractionnés nocturnes dans le froid. J’en ai des frissons 🤣\n\n#triathlon #training #cycling #ttbike",
       "timestamp": "2026-10-04T16:43:25+0000",
-      "views": 24675,
+      "views": 24676,
       "reach": 18325,
       "likes": 1316,
       "comments": 12,
@@ -826,325 +826,325 @@
     {
       "id": "17907675174664919",
       "permalink": "https://www.instagram.com/reel/DezhqmlJga6/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/861747922_18639606112032054_2287538660311184108_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RqQRoEY5THYQ7kNvwFe8Bp7&_nc_oc=AdpS_37-AzfsnSElbp_WLEbRR2GAdvO9MkW-9AjMYRA0DdpL4hLeiBPfezyfyfqUqxg&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIVs0UyjUgTuQcYfqfRcQgMMEtkznaJRH7AXu_05FnK8Z0ckT4YKY74CT0nIx32HWrv7MUxKvu6RA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUmQ8t4Mbilw5T3L3zKCuSvoVC36nfVQzOw2tn-hX1Ueg&oe=6B2BD321",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/861747922_18639606112032054_2287538660311184108_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=RqQRoEY5THYQ7kNvwFe8Bp7&_nc_oc=AdpS_37-AzfsnSElbp_WLEbRR2GAdvO9MkW-9AjMYRA0DdpL4hLeiBPfezyfyfqUqxg&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJSL1kPsKpEoeNYGbdTxqAkyhRdwzUqtCsyFHyPQbX-ZvmVeu9cPhszI-9TdekjBLp0DXuOSs6z9g&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU8CcOvbMrnPSFXtcTWxIHiDMnIlAmD2nZ0VYEXADITtQ&oe=6B2D24A1",
       "caption": "Le seul test qui a vraiment changé mon approche de l’entraînement c’est @themetabolicscan by @pyrene_lab. \n\nAlors commente « Metabolic Scan » pour tenter de gagner un code promo de 30% sur le test 🫰\n\nHâte de vos retours sur le test !! \n\n#triathlon #training #test #vo2max",
       "timestamp": "2026-10-22T17:34:40+0000",
-      "views": 24310,
+      "views": 24322,
       "reach": 17996,
-      "likes": 681,
+      "likes": 682,
       "comments": 93,
       "shares": 164,
       "saves": 148,
-      "interactions": 1093,
-      "avg_watch_time_ms": 18479
+      "interactions": 1094,
+      "avg_watch_time_ms": 18487
     },
     {
       "id": "18028646423911197",
       "permalink": "https://www.instagram.com/reel/Deg4GqtJkKL/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/848787231_18636992116032054_1524721197890102164_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_M02wMsc_EMQ7kNvwH7_HZr&_nc_oc=Adr5Fj6VWU3Jj1Jck6gWdu0QAXUJeSFNxSDPUOy2JP5v_FEJ8mYtOWQdbUfzPcwtV10&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIUvAuTNhWJHhLsGUXrwBlc2VOyU53n0EUE8LlLwOX6GvoZVICjLYIqbMACUqtmKLmP548KAHFXBA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVowP3W9zGEqoPQQMt-A0AduuHOaoMSCbv_J94GHgYBRw&oe=6B2BE887",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/848787231_18636992116032054_1524721197890102164_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=_M02wMsc_EMQ7kNvwH7_HZr&_nc_oc=Adr5Fj6VWU3Jj1Jck6gWdu0QAXUJeSFNxSDPUOy2JP5v_FEJ8mYtOWQdbUfzPcwtV10&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJFBqfLLwe06ol21vdvs7RXJuQKCFjoREH_C4Es6WjsQHDMj6dFrhpHxwsudl_F6vN27i9z_9ylGQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXQ-r-X-xtiRCBSPFWwmTXbBHp3lGfZ7rqJW0TtKkuhVg&oe=6B2D3A07",
       "caption": "Vieux-Boucau is the new Kona. \nEn même temps c’est la même densité j’ai l’impression 😅\n\nDésolé @xavierpotier @tristan_aucher j’avais pas assez chambré. Maintenant on est quitte 😘😘😘\n\n@challengevieuxboucau \n\n(La partie football est générée par IA)\n#triathlon #race #humour #ai",
       "timestamp": "2026-10-15T11:45:44+0000",
-      "views": 21483,
+      "views": 21485,
       "reach": 15314,
       "likes": 571,
       "comments": 23,
       "shares": 14,
       "saves": 7,
       "interactions": 617,
-      "avg_watch_time_ms": 13811
+      "avg_watch_time_ms": 13812
     },
     {
       "id": "18119506135821933",
       "permalink": "https://www.instagram.com/reel/Ddox5njN1Py/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/811102724_18629416729032054_3095773830686119065_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dCCfwIqhTW0Q7kNvwG73oZ6&_nc_oc=Adq1ysL9qd8VNSUrUo4XsCKSp9bcVve85rRKcWrzYqwud_F6JwUKwqbr74OKXpgYINo&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQKH32OoKxjlYi_1cVeqqZ7p891U4FhmF0pYcm87B-7oayIOZ3VwTZ_GyCydOUw-tNABWRNW_PHYKA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWxhOHmMKdkUv-YXHQypwNeUUR7iXaBYsJaCTnysJpr4A&oe=6B2BD859",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/811102724_18629416729032054_3095773830686119065_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=dCCfwIqhTW0Q7kNvwG73oZ6&_nc_oc=Adq1ysL9qd8VNSUrUo4XsCKSp9bcVve85rRKcWrzYqwud_F6JwUKwqbr74OKXpgYINo&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKm9H_i5ZzIrnpBUD3QHU4GLd0ROEoLDWhP7od-fr_KdBLR7iVH_FFwmt_Sp3Y05T55eRCL9zdSFQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWPVIVmBgYV6B244W_9yhn6Q3CaTqlvUKSHAH8kpK80jg&oe=6B2D29D9",
       "caption": "On peut s’entraîner autant qu’on veut, à la fin, on ne maîtrise jamais tout dans ce sport. \nEst-ce que ce serait pas pour ça qu’on l’aime tant ?\n\n#ironman #race #athlete #triathlon",
       "timestamp": "2026-09-23T16:52:47+0000",
-      "views": 21304,
+      "views": 21305,
       "reach": 14790,
       "likes": 559,
       "comments": 47,
       "shares": 26,
       "saves": 15,
       "interactions": 652,
-      "avg_watch_time_ms": 24254
+      "avg_watch_time_ms": 24253
     },
     {
       "id": "18171011686458386",
       "permalink": "https://www.instagram.com/reel/DeZmexKJLui/",
-      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/845505444_18635999650032054_1339591634332655971_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hGF_gG8OL8kQ7kNvwHoC95e&_nc_oc=AdprDzS320ZPumyi8QTwq8r3MNuHVYeZNdSLUfnq0ygGFvcfo3tayG8HodAFDSzzXIk&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQK6nkd7bEcaPjLov0mL0hoG20cXFDAn6J_aT09jax8N74UOT86jzUBRMOC5ATY4mKx3ujGSQ6lU5w&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVlZV-nnG9LxrIm0x41bEq_bQoC2ojm1hexYmOv3K8m9w&oe=6B2BD88D",
+      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/845505444_18635999650032054_1339591634332655971_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hGF_gG8OL8kQ7kNvwHoC95e&_nc_oc=AdprDzS320ZPumyi8QTwq8r3MNuHVYeZNdSLUfnq0ygGFvcfo3tayG8HodAFDSzzXIk&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLm8Ea5Vu4hCr-4tVYDLCCGGAEXw0y5QArJWD160wiPKvwQ8bfwMHQy1b47dkgw_mNGXaaUf3YYDw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVlKj9s_1iNRWbO3pUfLahotqfGfo9YVCfSEgPLEkAN5w&oe=6B2D2A0D",
       "caption": "En vrai je les ai fumés et c’est tout ce qui compte 😘😘\n@xavierpotier @tristan_aucher \n\nEncore un super weekend. Merci @challengevieuxboucau !!\nJe vous debriefe tout très vite. \n\n#race #triathlon #challenge #prono",
       "timestamp": "2026-10-12T15:56:17+0000",
-      "views": 21004,
+      "views": 21005,
       "reach": 13596,
       "likes": 433,
       "comments": 17,
       "shares": 14,
       "saves": 6,
       "interactions": 475,
-      "avg_watch_time_ms": 26865
+      "avg_watch_time_ms": 26864
     },
     {
       "id": "18125715820948955",
       "permalink": "https://www.instagram.com/reel/DgdGe2Lx06X/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/942132406_18653575132032054_8927352926309992246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=fnwJQcr2QxEQ7kNvwFtVpXV&_nc_oc=AdrxPw34LWQHiuT2iHVWcM-PBc8H7wEioIL3AODMFEHNgxV7OcJ4voRPu-kSIsS_mDE&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQK1xGiTdFC-hw-SrAoA40nZzvPVKOPzcG_FSYfYW6KFGej2i9ayKrZJ0oV4vWSe7Dj0qB7sLDwx2Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXQRbziqu_fLxd6BILvjiOMyenxsw2N1zLak8JibTBOVg&oe=6B2C0008",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/942132406_18653575132032054_8927352926309992246_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=EXOyfzQYhlEQ7kNvwFr7OT_&_nc_oc=AdpjzqeoZCQIATQBQw-nQ_JX82MJGPBovtvNXxNu-rPVOBHJ6fHOFtG0ajgWFSyaZPU&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKJ3XAq6CCUhQQk7pgedy0Kik5jroStEmFZZWGFdqzzluq8tHEPijuBCBnd5FS97O2yeEydK5xijQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWmAf9pfeuCzPynyetrXV3d30-1VzgXRRkGFRX7pUqiLw&oe=6B2D5188",
       "caption": "Tuto rapide pour les freins qui couinent 👀\n\n#cycling #tuto #brakes #training",
       "timestamp": "2026-12-02T17:35:03+0000",
-      "views": 20906,
-      "reach": 14398,
+      "views": 20927,
+      "reach": 14472,
       "likes": 245,
       "comments": 24,
       "shares": 21,
       "saves": 31,
       "interactions": 323,
-      "avg_watch_time_ms": 13177
+      "avg_watch_time_ms": 13175
     },
     {
       "id": "18000096741103114",
       "permalink": "https://www.instagram.com/reel/DgLB6-uNSyn/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/933445156_18651837943032054_3206690304734268289_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J7PSQDtSgi0Q7kNvwHKSISF&_nc_oc=AdrScA_t_jCMbZALCioKzqE-EMiDLrEL0AyNgrUU8MID8F2yXq9zJrQOMXPzctOAxpU&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIseR3AbeDSg1unexKmVdmT244XmBtSmcVFYmA9fLVELdkCwxeeL0pw72_tEetZ5xE2X6pfRYXwXw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWXVp2T_G8oSVmjkExArSnI6RxW-1VMnK1hq7DpIr0DOw&oe=6B2BE363",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/933445156_18651837943032054_3206690304734268289_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=J7PSQDtSgi0Q7kNvwHKSISF&_nc_oc=AdrScA_t_jCMbZALCioKzqE-EMiDLrEL0AyNgrUU8MID8F2yXq9zJrQOMXPzctOAxpU&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQIUo1BMzoOaoipkGriiVOt_n8Jzub_q2djHfKRNWd7hC2hzSAXZAJWnjnKcFqR6zi_yvO_dTrV-8A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVSkyKxNC2qv3gYloj6K06qZPSsjfkwuVZI2G7QT8McDQ&oe=6B2D34E3",
       "caption": "Alors les lunettes on les met par dessus ou par dessous le bonnet ??\n\n#triathlon #tips #gear #race",
       "timestamp": "2026-11-25T17:09:14+0000",
-      "views": 20379,
-      "reach": 14945,
-      "likes": 988,
+      "views": 20413,
+      "reach": 14954,
+      "likes": 990,
       "comments": 24,
       "shares": 26,
       "saves": 68,
-      "interactions": 1115,
-      "avg_watch_time_ms": 33830
+      "interactions": 1117,
+      "avg_watch_time_ms": 33860
     },
     {
       "id": "17991827751088977",
       "permalink": "https://www.instagram.com/reel/DgSMP04N3qw/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/936269122_18652318135032054_5036301119897074614_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=H4nKea7Gl8IQ7kNvwETruJx&_nc_oc=AdpxIslJhRBRlPmJgKzVoeEIHWD8IWcg292d5mSTQo6MQS7VMO4-g7E0fhWMwM6dkhs&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJy0aLFFi4h4bdueZsLKcmmEaViTCOD9xbg_ZqJxayXDCqd1M1VjPIi_V7gxxfYvfe9PP-T-AIMXA&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQWAfsixTTgxvHT_G3kEhJg5cOj_7RBN5w3WJpWITqxj8w&oe=6B2BF344",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/936269122_18652318135032054_5036301119897074614_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=H4nKea7Gl8IQ7kNvwETruJx&_nc_oc=AdpxIslJhRBRlPmJgKzVoeEIHWD8IWcg292d5mSTQo6MQS7VMO4-g7E0fhWMwM6dkhs&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQJObXvxN-Gjehavw_rj_RfKEvoG3TfbEJe_xf-81kBRzwAFw8-zwSC9jjRzOo0mpBjoUNVigY-TOQ&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQUxjqZCsXihILa0D-S9qNVCEL_z1VqFYe5Vw6lTwp-_NA&oe=6B2D44C4",
       "caption": "L’EP1 de mon podcast avec @evaamarsac dispo sur ma chaîne YouTube en bio !! \n\n#triathlon #podcast #pro #interview",
       "timestamp": "2026-11-28T11:54:11+0000",
-      "views": 18506,
-      "reach": 13233,
-      "likes": 381,
+      "views": 18556,
+      "reach": 13251,
+      "likes": 382,
       "comments": 17,
-      "shares": 62,
+      "shares": 63,
       "saves": 25,
-      "interactions": 492,
-      "avg_watch_time_ms": 20306
+      "interactions": 494,
+      "avg_watch_time_ms": 20323
     },
     {
       "id": "18217683670368982",
       "permalink": "https://www.instagram.com/reel/Dg1-AwWt7Ff/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/958606409_18656663956032054_5426667957977046600_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=igVTUj4yXBAQ7kNvwEUrHUw&_nc_oc=AdomRHIxc8AJfZWdBYxyDRiVLutpgonZ0_hgrazJ3UEtlPksETjNMPjIy0xqw3_ZSOg&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQLn0MV8kK7kbFLcldLZ2t0NxBJmBHoFj-JTtS6nr21Ndm_EHzlKaBKSeaQXQbwSsBYDmzdyidST9w&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVqKXdmTGwlHFtvO4RDSfptHu3BlJVjvbj90B1FxY7nyw&oe=6B2BF519",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/958606409_18656663956032054_5426667957977046600_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=igVTUj4yXBAQ7kNvwEUrHUw&_nc_oc=AdomRHIxc8AJfZWdBYxyDRiVLutpgonZ0_hgrazJ3UEtlPksETjNMPjIy0xqw3_ZSOg&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQIrdW0VkyAU9mXbbzbonBV50DZAQXr4lBGmcElqiueOvRA3qe1IPaHLcjFCktFkS_Dt_erXl8_s-Q&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVjCIX15h4fRgxKZARuKba5D3fbxi7bNF1iTDeVfaXCFQ&oe=6B2D4699",
       "caption": "Le meilleur cadeau de Noël pour un cycliste ?\n\nGo follow @parisbikeco pour shotgun les prochains slots ;)\n\n#xmas #bikefit #present #cycling",
       "timestamp": "2026-12-12T09:21:49+0000",
-      "views": 16524,
-      "reach": 12753,
+      "views": 16682,
+      "reach": 12879,
       "likes": 564,
       "comments": 6,
       "shares": 9,
       "saves": 18,
       "interactions": 602,
-      "avg_watch_time_ms": 10313
+      "avg_watch_time_ms": 10307
     },
     {
       "id": "18021911921722512",
       "permalink": "https://www.instagram.com/reel/Deexo7Mt9Q1/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/849853909_18636698914032054_4796889926931781139_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8R_uOeDxIxIQ7kNvwHwmQTz&_nc_oc=AdrQ0nY7vQnPef1X_VGYLGNJ0JUdKyWTkMtBJ9gtBiLP9tjrWy3hKDJJxPb4qcLV8uI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJfkv62PFvBQwjP6TSJLXyhY33-2qUJlbOFlyRVpfo9UJwjZo_jj9-IJmLFIUb5bWCdxt3EJhxJng&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUAeHEw9tlPnVao--MYYeflD2uM3Najo6wMIQepnZG93w&oe=6B2BDAF1",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/849853909_18636698914032054_4796889926931781139_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8R_uOeDxIxIQ7kNvwHwmQTz&_nc_oc=AdrQ0nY7vQnPef1X_VGYLGNJ0JUdKyWTkMtBJ9gtBiLP9tjrWy3hKDJJxPb4qcLV8uI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKOeo4monZ6Ycga6aOB2dEBlouajgs6Qp7LhEwVDgyf22A8Hf91abrWq5gapnNRvMhtOl8s13pLGg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWVgCbmbrTfdvwuTLuzhw1qMy_KIiOjWUSyu3X4NZCT-w&oe=6B2D2C71",
       "caption": "La densité à @challengevieuxboucau 😶‍🌫️😶‍🌫️\nFaire sub4h n’était meme pas suffisant pour faire top20 les gars 🥵\n\n#race #triathlon #stat #data",
       "timestamp": "2026-10-14T16:10:04+0000",
-      "views": 14604,
+      "views": 14605,
       "reach": 9790,
       "likes": 600,
       "comments": 33,
       "shares": 29,
       "saves": 9,
       "interactions": 675,
-      "avg_watch_time_ms": 16261
+      "avg_watch_time_ms": 16259
     },
     {
       "id": "18126038140717037",
       "permalink": "https://www.instagram.com/reel/DfPvHT8tYuT/",
-      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/882420425_18644192527032054_2044192126632558993_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=u4mrCj-cTmIQ7kNvwGUOCMJ&_nc_oc=Ado78H_MHH0VvWP4etR13IPBohy1Q_FnZ7fvgr-hf5i3psQAjq4xNPnmhn9lAMn66eg&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJ9XPhcSCPsOdY12DAqzHDMYyPJM_DwLrU5KUZQmIYEjAoD4TvJOi-fpj5-a9j1RFJ8oWvqWnNiLQ&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWgpVvZ6uHKoJRoqHOKA1fW03gjmWU_xgyG3uYkNIw_0Q&oe=6B2BF3DE",
+      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/882420425_18644192527032054_2044192126632558993_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=u4mrCj-cTmIQ7kNvwGUOCMJ&_nc_oc=Ado78H_MHH0VvWP4etR13IPBohy1Q_FnZ7fvgr-hf5i3psQAjq4xNPnmhn9lAMn66eg&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKvCR05m_vDDoQM4Ux-gOOA682PaCTD-dlG6mc3lpR0xpyNPPj3BY45MfuzffRcuteEx_PTTgzdnw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQUmih9aI6mu9Gw_Bwee5mdU9nC8OkNexeikvSzi3XoXqQ&oe=6B2D455E",
       "caption": "Pourquoi avoir la bonne transmission ça change tout :\n\n1/ ça permet de pouvoir être à bonne cadence en montée ou en descente \n2/ ça permet d’être au milieu de la cassette en vitesse de croisière donc la chaîne est droite et le rendement meilleur\n3/ mettre un plus gros plateau permet un enroulement plus faible de la chaîne, et fait gagner quelques watts à la marge. \n\nDans tous les cas, il ne faut pas céder à la « mode des gros plateaux », car ça risque de vous faire pédaler trop en force, et surtout en triathlon c’est pas bon. \n\nD’où mon app pour vous aider à vous y retrouver : antoningoudet.github.io/triathlon/chainring\n\nEn tout cas si vous devez changer : @alugear_components c’est top (et c’est beau). Ils m’ont envoyé ces produits mais je les teste déjà depuis un an avec mon argent. \n\nVos questions en commentaires 😏\n\nAh, et quand on remet la chaîne, le mieux est quand même de changer le quicklink. Si vous sentez une petite butée tous les 2-3 coups de pedale après coup, c’est qu’il faut vraiment changer. \n\n#cycling #tuto #chainring #alugear #triathlon\nPartenariat avec @alugear_components",
       "timestamp": "2026-11-02T16:30:23+0000",
-      "views": 10932,
+      "views": 10937,
       "reach": 7422,
       "likes": 443,
       "comments": 83,
       "shares": 28,
       "saves": 70,
       "interactions": 628,
-      "avg_watch_time_ms": 23487
+      "avg_watch_time_ms": 23481
     },
     {
       "id": "18239439478323018",
       "permalink": "https://www.instagram.com/reel/DgqDiBONkzS/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/944960354_18654807565032054_6135310782292481742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WE15gydVJRwQ7kNvwEoa0a1&_nc_oc=AdoU4t3q0JPhrGXuTS-52gO5-J2g3ZiZV3Bm7lP_jeWOdEWgzUgUCnfJOASvr8Y1Snk&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJKQ6H5r_vpfBoi1jzD9-72DwHJ4k3b7jZXRx_U7e6E2xxOqPGNM_Fx3vVp3aFKPmPmntQxiGwlWA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVNDz1rVZDdam7lrEmeHHxBXwo_h5dbYYe8wEvpSKEbJA&oe=6B2C03C8",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/944960354_18654807565032054_6135310782292481742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WE15gydVJRwQ7kNvwEoa0a1&_nc_oc=AdoU4t3q0JPhrGXuTS-52gO5-J2g3ZiZV3Bm7lP_jeWOdEWgzUgUCnfJOASvr8Y1Snk&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKoJBP747bMUiw7xvua_N0dRP_Jv2XDDkqMtk0jni7ioWCrQ2ZQS0IOYaUNiCY1bNYHqu2BT88xVA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQULrtvtza3p9-2EVSN3JZ94C7qneGg8uRF5GLbFXJefYA&oe=6B2D5548",
       "caption": "Reste jusqu’à la fin si tu veux me voir essayer de faire la star sur un rooftop.\n\n#vlog #run #race #10km",
       "timestamp": "2026-12-07T18:19:40+0000",
-      "views": 9807,
-      "reach": 7031,
-      "likes": 140,
+      "views": 9857,
+      "reach": 7059,
+      "likes": 141,
       "comments": 10,
       "shares": 8,
       "saves": 6,
-      "interactions": 165,
-      "avg_watch_time_ms": 17703
+      "interactions": 166,
+      "avg_watch_time_ms": 17669
     },
     {
       "id": "18017666015951172",
       "permalink": "https://www.instagram.com/reel/DfUzSfGNLEV/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/886654933_1433434932273828_7290360249863162230_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lzAupYvasH4Q7kNvwF4JEpT&_nc_oc=AdoUL3vZGpxswFEyTyy7Ma5BUGZxu20Tjp4xFG9YMePFwA9bzwBMc7KD_bgxJbGYq24&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJ1rBuz99WY5WnOTMiCgVmnVLczY5lS7NITcx3K95xtB3qWthHPAmoY3KB5Ko_jxBs6OlRxEeFOYA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQWjxNmojlPEs4hAx9OJorsBds5fdnwxSJRMjU7lFC_lcA&oe=6B2BF636",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/886654933_1433434932273828_7290360249863162230_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=lzAupYvasH4Q7kNvwF4JEpT&_nc_oc=AdoUL3vZGpxswFEyTyy7Ma5BUGZxu20Tjp4xFG9YMePFwA9bzwBMc7KD_bgxJbGYq24&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQL8vhUd4m8ZIUV0_YM6IR12GuQZ8vd5n0kNure1wPwKVmiwHaFvpRo4joJVeIZcHZgRQHZRoSoQ9A&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQXQ55rEd66iOqzOHe221MAy2aVOHBWJgnM7-gxtgiLvLQ&oe=6B2D47B6",
       "caption": "Note pour plus tard : faire de genre de vidéos avant la séance, pour éviter d’avoir le cerveau oxy (cc @xavierpotier)\n\n+ ne pas oublier les micros à la maison 😶‍🌫️\n\n#running #humour #game #triathlon",
       "timestamp": "2026-11-04T15:45:14+0000",
-      "views": 8416,
+      "views": 8419,
       "reach": 5349,
-      "likes": 190,
+      "likes": 191,
       "comments": 36,
       "shares": 20,
       "saves": 0,
-      "interactions": 250,
-      "avg_watch_time_ms": 23982
+      "interactions": 251,
+      "avg_watch_time_ms": 23992
     },
     {
       "id": "18659140669018560",
       "permalink": "https://www.instagram.com/reel/DgX9fV8tEM6/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/936501891_18652975780032054_3986198231095652287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=R9_M2VMkWN4Q7kNvwGrSx0q&_nc_oc=AdqrCpyUquj_FDO-t5kRcoGNvS8fbJlDpKhkICVsXZrw_bnOsIwGkmNITkrR0QVkm9s&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIbue9UijCVeYtaJJaSEV4H_vHMepQLXPcsT1_CpydcMXOoOSCZ-Kg2lV0dEF3a0uULRMmDaPNLaQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVGD8T90LGKHvQYmY-G-QHImSiIr2Z8AKPjP5zHc6Ai-w&oe=6B2BFB79",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/936501891_18652975780032054_3986198231095652287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=a_T-tLtcoxIQ7kNvwHrOpIs&_nc_oc=AdqhIS0CAdqNoggAan2ym3WdJJ6V1VPHcqBTFAUfP_lbzJ-z7H1xCNLS8W5AQI6a3gY&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKgDwHYGsW_Xglr7QN9gQ8vax4G4DiPvdpUc9k5SqLu_j8Vq1Sdc5iLKfjk7TtgZBYr51Q6NEF57A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXyv4XPhZa4qdxyyEwIbpoFYLfZxTkHoHs0IPbOki6h6g&oe=6B2D4CF9",
       "caption": "Les éducatifs en natation on en pense quoi la team ??\n\n#triathlon #triathlete #entrainement #hometrainer #running",
       "timestamp": "2026-11-30T17:41:07+0000",
-      "views": 7760,
-      "reach": 5410,
+      "views": 7767,
+      "reach": 5422,
       "likes": 296,
       "comments": 36,
       "shares": 15,
       "saves": 13,
       "interactions": 363,
-      "avg_watch_time_ms": 25549
+      "avg_watch_time_ms": 25554
     },
     {
       "id": "17974407929964512",
       "permalink": "https://www.instagram.com/reel/Dg79Ha8NGWX/",
-      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/956338248_18657753571032054_5216103187848194060_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FDYgEMOlZSYQ7kNvwEZ6avX&_nc_oc=AdrcdD59m5VDW3Uxl29I-Br-0ML6pBf7ervxd41Pp-U7t67LTa3LFBWamtAQQV9Jo6Y&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQI49ByHJPY-w1_bTdzhjsfbi0FZ5P7BuX-MlTTsZ2NvvL2CibSHp2Lma8dYP1OxHzPvcBk0yiJcTA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQV1T53VHiQdj7CDg8hYm8T6lC116TdTLVyYUfZMh1eFTQ&oe=6B2BD423",
+      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/956338248_18657753571032054_5216103187848194060_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=FDYgEMOlZSYQ7kNvwEZ6avX&_nc_oc=AdrcdD59m5VDW3Uxl29I-Br-0ML6pBf7ervxd41Pp-U7t67LTa3LFBWamtAQQV9Jo6Y&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLTWdlwvj8d1UkDBdeZbnA4k1t8WYaNFERJ9yd2DGrfPYmOAImP6GlW7OxIlFMnjNq8P_QWm9esMQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWlR__Ktgay2eRD9koNSfyvlwNLHUsvbX3m8bBORJNn9w&oe=6B2D25A3",
       "caption": "A choisir : mauvais triathlète ou mauvais père 😅\n\n#triathlon #humour #dad #athlete",
       "timestamp": "2026-12-14T17:08:56+0000",
-      "views": 7345,
-      "reach": 4382,
+      "views": 7441,
+      "reach": 4434,
       "likes": 54,
       "comments": 0,
-      "shares": 15,
+      "shares": 16,
       "saves": 4,
-      "interactions": 73,
-      "avg_watch_time_ms": 9283
+      "interactions": 74,
+      "avg_watch_time_ms": 9279
     },
     {
       "id": "17935311672142776",
       "permalink": "https://www.instagram.com/reel/DfAT1FLpEwi/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/869276677_1152684857712001_6928902634202249387_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=ekaDJeY-ydoQ7kNvwG32d4l&_nc_oc=AdrpJgaDJcKvdekjRz2YzcXM0jHlBL8Ljjh3vDxdpOZLOHfDeN7WTJgHj7qWZnATkjc&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIFct5NULHQf-Vde-iGhYx3fDb8SxJdC-UOMjE21x5fZ8nsTLEvSSKVBSumHgdlaxR11mIbVejxVw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQW9ROognoa89oGakJN9XyQbPkTrV2YgHOCIOUJg9peFgQ&oe=6B2BFE86",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/869276677_1152684857712001_6928902634202249387_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kMuwnO7fVAQQ7kNvwFlMMCP&_nc_oc=Adq0RwmKLv4pTJ3iaY9iU38Ozl_uN9QjDkPQJZAtebysV8nFZQqhVruptYTn5N7oeT8&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLrG2hySAdFTXk1tHxlRawkKBkYHj5Sy8BZBok8g3vjrVWcoKM1yssS-xZ2biAss7HLH5zUQ9h_pw&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQU2Dkq0wxWiEJtXTsjyz0STeIwxhablrJ1Ty_Rl-ibMRQ&oe=6B2D5006",
       "caption": "MK6 LE VLOG\nJ’en ai encore mal aux jambes mais ça valait le coup\n\n#marseillecassis #race #vlog #athlete",
       "timestamp": "2026-10-27T16:44:26+0000",
-      "views": 7123,
+      "views": 7128,
       "reach": 5285,
       "likes": 124,
       "comments": 7,
       "shares": 7,
       "saves": 2,
       "interactions": 142,
-      "avg_watch_time_ms": 21299
+      "avg_watch_time_ms": 21313
     },
     {
       "id": "18142812571571723",
       "permalink": "https://www.instagram.com/reel/DdtpJwFp4IH/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/825322605_18630040150032054_4273349932727177399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l44M0XscEHoQ7kNvwHQ8Eyi&_nc_oc=AdpthKRbGOlKfQ2XrTVflV-VqqPSbkwX9_VBRUbaILace6dL6OlBnNQPNK1jZQ5aXqE&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQIWP6sLwpDGeDT4EwHkAPNp3Na4MD0n4Zq1Wt58KfQ3Y83lwR4qkHQgVPE2afAK6DN39y3UAbnGOg&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQVK7FaDIAOc3p1wSzpR7d3EXxjMlQjVdwLJN9kp3sSGtg&oe=6B2BD145",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/825322605_18630040150032054_4273349932727177399_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=l44M0XscEHoQ7kNvwHQ8Eyi&_nc_oc=AdpthKRbGOlKfQ2XrTVflV-VqqPSbkwX9_VBRUbaILace6dL6OlBnNQPNK1jZQ5aXqE&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQIN1BIfKy4htShloj0a-QY7VREIz5IxJyRr7jhqmMKH2HYB9xw3qMTVDVm9x-ay0avBPSxSOAQtJA&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQV1Ub06th_WwVkx7NIU3-y3cQ5Gd_XYJsmxeI9m8QPpSA&oe=6B2D22C5",
       "caption": "The bad day almost stopped me tbh\n\n#race #ironman #triathlon #motivation",
       "timestamp": "2026-09-25T14:11:36+0000",
-      "views": 6668,
+      "views": 6669,
       "reach": 4332,
       "likes": 209,
       "comments": 13,
       "shares": 3,
       "saves": 5,
       "interactions": 233,
-      "avg_watch_time_ms": 6690
+      "avg_watch_time_ms": 6689
     },
     {
       "id": "18145841239719359",
       "permalink": "https://www.instagram.com/reel/DgxsfluN2MD/",
-      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/946173067_18655727941032054_3932685681616169653_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=33qF1rl6aZsQ7kNvwHPcDz2&_nc_oc=AdqnJTAs_QeilVe51zdZMf_NX9Wt_Ml1rqY9bpL_hDZGK2HCOSw4rzdmW9uZmLA2IeU&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQLPTOZKwNtDw-QKXD4xBc51tog6_IsNJUxWvogBR7JE-K8IR9OvoclmxUeM6Gun_lbPxpSw_F10Pg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVMzTiatGHBaLT1g4nzNuXjbaZdkAtDDWvR94AOhtDRWw&oe=6B2BFD87",
+      "thumbnail_url": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/946173067_18655727941032054_3932685681616169653_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=33qF1rl6aZsQ7kNvwHPcDz2&_nc_oc=AdqnJTAs_QeilVe51zdZMf_NX9Wt_Ml1rqY9bpL_hDZGK2HCOSw4rzdmW9uZmLA2IeU&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQIAZUmYlfvTEMIk_Nmj9LeX2K9166YPpXkeqdZDypg3kQSbDP_ixWBLy1UDn2U_xwvQsVo8-z_Y3g&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXneFVFItywqkdg6gkqEN3kLABwwh9Rxlfu3I6xJWVF1A&oe=6B2D4F07",
       "caption": "Plus elle est petite, mieux c’est finalement…\n\n#triathlon #velo #tip #ttbike",
       "timestamp": "2026-12-10T17:32:17+0000",
-      "views": 6270,
-      "reach": 5434,
-      "likes": 176,
+      "views": 6298,
+      "reach": 5458,
+      "likes": 178,
       "comments": 1,
       "shares": 28,
       "saves": 57,
-      "interactions": 262,
-      "avg_watch_time_ms": 17457
+      "interactions": 264,
+      "avg_watch_time_ms": 17434
     },
     {
       "id": "17913610896475922",
       "permalink": "https://www.instagram.com/reel/DfryJScNxM0/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/902173176_1435450734902362_939260150959091304_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cXrExrHfmkgQ7kNvwFu9EjP&_nc_oc=AdrqPO7Jx8DB60lLAzg1iZZ11DAWga9BK02MrxU1TjmOcTHPvEefLFCnl4lOJTxpoG4&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJR289xwXD3K_mAz3OE4SGuHr0dDc8oKZKypugvKdDB8wP9TYopeDR7NHv3PKzDlsQ-CFPxrVZWfg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWE8T9VKHmEqWFpeHrXk6u9GOhlM4GqGkEnvo51VjIEjQ&oe=6B2C08CE",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/902173176_1435450734902362_939260150959091304_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cXrExrHfmkgQ7kNvwFu9EjP&_nc_oc=AdrqPO7Jx8DB60lLAzg1iZZ11DAWga9BK02MrxU1TjmOcTHPvEefLFCnl4lOJTxpoG4&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQL7fsObAcobB3njdwY26MtGicNxbU8CbZsIrztpdRH6IBw9y2slMQiQ5ww22LJLSwHC2EoR2BgDUw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXaGZB-uM_Wr_Ndzxim0iCNQu7qOPpQ-vLhpWynW7VQ-A&oe=6B2D5A4E",
       "caption": "On a eu chaud… une idée d’objectif pour l’année pro ? 🫣\n\n#triathlon #races #target #athlete",
       "timestamp": "2026-11-13T13:55:18+0000",
-      "views": 6255,
-      "reach": 4090,
+      "views": 6258,
+      "reach": 4097,
       "likes": 195,
       "comments": 16,
       "shares": 3,
       "saves": 1,
       "interactions": 218,
-      "avg_watch_time_ms": 9251
+      "avg_watch_time_ms": 9248
     },
     {
       "id": "17870378748675389",
       "permalink": "https://www.instagram.com/reel/DgvDJSHxmzh/",
-      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/952327585_18655317358032054_8434894023284727862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3vbsh4YmNpYQ7kNvwFQEHDg&_nc_oc=AdoDmbB6r4BveNI4Lq95lj6OyYQh4VGFyhjhBvFkiKkJTue_nylZEq1_dp_ZSHNwIFM&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQI7JAlxTs1izY615h0vR_p5BrvTAsFWA7FqPIglSztf1TbT2K0B_8XA__VhoJawQI_I3uC-E-hL9A&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVf0loUPszJHuWfTvcG9fp81hzjaNRRnJNn26fME4js4A&oe=6B2BFCFF",
+      "thumbnail_url": "https://scontent-fra3-2.cdninstagram.com/v/t51.82787-15/952327585_18655317358032054_8434894023284727862_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3vbsh4YmNpYQ7kNvwFQEHDg&_nc_oc=AdoDmbB6r4BveNI4Lq95lj6OyYQh4VGFyhjhBvFkiKkJTue_nylZEq1_dp_ZSHNwIFM&_nc_zt=23&_nc_ht=scontent-fra3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKKWA5Lk1mfiMABTuiGll4XrT1UFcUjjkf8fyl_jWHgGpYKdQQSEjcDNHMDiSF_1MFs0-NfdorcBg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXV4KOtOelrrpblEXNejS4-29fchJYT7Mv9P6caYYWLTg&oe=6B2D4E7F",
       "caption": "T’as déjà checké la position de tes cales ? C’est la base 😌\n\n#velo #triathlon #tip #bikefit",
       "timestamp": "2026-12-09T16:52:21+0000",
-      "views": 5102,
+      "views": 5121,
       "reach": 4451,
       "likes": 94,
       "comments": 2,
       "shares": 10,
       "saves": 22,
       "interactions": 128,
-      "avg_watch_time_ms": 16011
+      "avg_watch_time_ms": 16037
     },
     {
       "id": "18085736909549091",
       "permalink": "https://www.instagram.com/reel/Dg16BZmN-O5/",
-      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958107655_1187485440395360_1593036914783191804_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KelrWzIWlLgQ7kNvwFdLIZG&_nc_oc=AdogkDofSOiIj4XA2oZdqG8nU8kJkdUdPHXyHNVOwrxI-Wjw3kJbdYpX7CeNyjN12_0&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQKyQBaUqP3E2nG7lqgx-5UyBKM47g8uvrGpSP4FAwq3inzApRwIx1jUrZjhBUI4gPocgS8EfwF3Hw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQUmnE3YbSYlLstRiG1VPneRyGvcvfSW0XIh93m1Lz5b4A&oe=6B2BDC6D",
+      "thumbnail_url": "https://scontent-fra9-1.cdninstagram.com/v/t51.82787-15/958107655_1187485440395360_1593036914783191804_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KelrWzIWlLgQ7kNvwFdLIZG&_nc_oc=AdogkDofSOiIj4XA2oZdqG8nU8kJkdUdPHXyHNVOwrxI-Wjw3kJbdYpX7CeNyjN12_0&_nc_zt=23&_nc_ht=scontent-fra9-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQKFMH4pIiSjpXG45bku2ux4gPgpdLOkZSZI3lqWh66MGibgG03Cv4rnd5CBnoswQv25iQ9romNmZQ&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQXQ3OHuPD-cd3bOOZg5FaPqGRYJpBeFOyG0-_ZszYpUsQ&oe=6B2D2DED",
       "caption": "Ou les Nike Apex si tu insistes…\n\n@canyon_france \n@scopecycling \n@parisbikeco \n#santa #xmas #cycling #ttbike",
       "timestamp": "2026-12-12T08:47:42+0000",
-      "views": 4894,
-      "reach": 3412,
-      "likes": 300,
+      "views": 4974,
+      "reach": 3477,
+      "likes": 305,
       "comments": 8,
-      "shares": 2,
-      "saves": 4,
-      "interactions": 323,
+      "shares": 3,
+      "saves": 5,
+      "interactions": 330,
       "avg_watch_time_ms": 5469
     },
     {
       "id": "18139667332733766",
       "permalink": "https://www.instagram.com/reel/DgdEzrrxFjM/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/942132406_18653572180032054_8587450795296534658_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LiSkRtJNV10Q7kNvwG1p3d1&_nc_oc=AdporpMy02fnA_beb8zZSj_DssOg4HzMFKVBLXMgIgfA0NJFtu-zQgYs0sLuQwfLqVA&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQK8eOzmK7a0IC78iujFAXvT_QV9Kye821qS6cHQaOANMOTO6b0MzXzDYfcs3UtSQhBINFA_91u-pg&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQVk5PTcz32X-fiVjCiPBTzc1X-ht2KfxiR8HKHyiTMKHg&oe=6B2BFFD6",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/942132406_18653572180032054_8587450795296534658_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=LiSkRtJNV10Q7kNvwG1p3d1&_nc_oc=AdporpMy02fnA_beb8zZSj_DssOg4HzMFKVBLXMgIgfA0NJFtu-zQgYs0sLuQwfLqVA&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQLWCq_maqlwTybH09xzHvZlS2vWbKp2Ib_mjkNcGGg2mlqFD3EESNgNCiTOVUIER6XGxi8q3Q4nuw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWxvB3rD9N5dtPrNoXoJz5_X1qn_B6BFOn7n8aMbpGshw&oe=6B2D5156",
       "caption": "Hop hop hop l’hiver on se dépêche, y’en a qui veulent bosser.\n\n#cycling #training #triathlon #winter",
       "timestamp": "2026-12-02T17:21:47+0000",
-      "views": 4822,
+      "views": 4829,
       "reach": 3555,
       "likes": 267,
       "comments": 3,
       "shares": 14,
       "saves": 6,
       "interactions": 300,
-      "avg_watch_time_ms": 5436
+      "avg_watch_time_ms": 5430
     },
     {
       "id": "18096556091180878",
       "permalink": "https://www.instagram.com/reel/DfpmoTItMRl/",
-      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/901232425_3794967673987109_8269039961611363911_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=2Veoe0FREZQQ7kNvwH_yTsL&_nc_oc=AdoGRITvb2LDKo0qlYn3RbYl028dld1ly00wFlOgUTqr5Ps_nXdQ0RSPSqqThriBM5I&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=4JjLyQSCT50O_g2vLInzOA&_nc_tpa=Q5bMBQJNgd4LziAUeQh_du2P1cYs9tDu_c35CvAkdGgzAdDDn25FrVnevEkAaMplNK-AshBA8W8yDClvJw&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWpKgwsY0WEAu1A6jvixe9vXJtil-GeQ0VYlai-2pw0Vw&oe=6B2BE21C",
+      "thumbnail_url": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/901232425_3794967673987109_8269039961611363911_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=8Vt9i_mpWKIQ7kNvwF6tfQu&_nc_oc=AdrpUPULrHoF0UVmLpB17gTm40oi-Gx_6qSJY8_CYuJ7jNydNLxHfUj7thBdPR-L3LI&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=nsTddVuAM_pb3Vy-joAbNQ&_nc_tpa=Q5bMBQID2HjVQHte7Rq9M6jiAzUr3DjGN9PewOUG_RVLjhXk2jfRBWN0bSCGtBAHYLO6dfRcPMlSWkJQdA&_nc_ct=FQQlBhUKLDwVChUMAAAA&oh=00_AQWZkwpDafjFDNCUz2EfBZU1NGJPXui36ViqS26xtnC-4g&oe=6B2D339C",
       "caption": "#triathlon #training #art #trend",
       "timestamp": "2026-11-12T17:36:31+0000",
-      "views": 4607,
+      "views": 4610,
       "reach": 3284,
       "likes": 212,
       "comments": 2,
@@ -1198,6 +1198,10 @@
     {
       "date": "2026-12-19",
       "followers": 12889
+    },
+    {
+      "date": "2026-12-20",
+      "followers": 12888
     }
   ]
 }

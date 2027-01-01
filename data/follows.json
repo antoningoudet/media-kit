@@ -1,16 +1,306 @@
 {
- "updated_at": "2026-12-08",
+ "updated_at": "2027-01-01",
  "since": "2026-04-01",
  "note": "Abonnés gagnés par reel, relevés dans les statistiques web d'Instagram (instagram.com/insights/media/<pk>/) : l'API ne les donne pas pour les reels. Mis à jour une fois par mois.",
  "reels": [
+  {
+   "id": "18007442553030385",
+   "sc": "Dhm_ok0pAlk",
+   "pk": "4064215578995591524",
+   "date": "2026-12-31",
+   "title": "Va falloir trouver une bonne excuse en rentrant…",
+   "views": 129426,
+   "saves": 1070,
+   "follows": 330
+  },
+  {
+   "id": "17884883496633115",
+   "sc": "DhnAKJMphLC",
+   "pk": "4064217885795816130",
+   "date": "2026-12-31",
+   "title": "En même temps je lui avais dit que je l’avais acheté 500 pour pas lui faire peur",
+   "views": 61737,
+   "saves": 45,
+   "follows": 25
+  },
+  {
+   "id": "18115537694186320",
+   "sc": "DhnRSbzpK-W",
+   "pk": "4064293222323892118",
+   "date": "2026-12-31",
+   "title": "Rendez-vous au printemps",
+   "views": 1304,
+   "saves": 0,
+   "follows": 1
+  },
+  {
+   "id": "17981047995177074",
+   "sc": "DhkvbSvpVxy",
+   "pk": "4063581347533642866",
+   "date": "2026-12-30",
+   "title": "Que du fake : il fait moche et j’ai pas de copine mdrrr",
+   "views": 366120,
+   "saves": 727,
+   "follows": 85
+  },
+  {
+   "id": "18145986940545480",
+   "sc": "Dhk45HkJ2Hx",
+   "pk": "4063622979532579313",
+   "date": "2026-12-30",
+   "title": "Je me suis juste trompé de carte !!",
+   "views": 161845,
+   "saves": 172,
+   "follows": 37
+  },
+  {
+   "id": "18663941494040188",
+   "sc": "Dhk3RIcpBPV",
+   "pk": "4063615833654694869",
+   "date": "2026-12-30",
+   "title": "Go faire du CLM dans l’herbe…",
+   "views": 29737,
+   "saves": 7,
+   "follows": 1
+  },
+  {
+   "id": "18392340175234056",
+   "sc": "DhksEDEp7lz",
+   "pk": "4063566556018751859",
+   "date": "2026-12-30",
+   "title": "Commente New Jersey pour la trace du dimanche ;)",
+   "views": 19883,
+   "saves": 20,
+   "follows": 3
+  },
+  {
+   "id": "18003492870062297",
+   "sc": "DhkmkA0psOZ",
+   "pk": "4063542364346958745",
+   "date": "2026-12-30",
+   "title": "On en a besoin",
+   "views": 13161,
+   "saves": 21,
+   "follows": 2
+  },
+  {
+   "id": "18141692113680203",
+   "sc": "DhlQNRCpR4n",
+   "pk": "4063725519167102503",
+   "date": "2026-12-30",
+   "title": "Des frissons… tellement hâte de la saison !",
+   "views": 11529,
+   "saves": 20,
+   "follows": 1
+  },
+  {
+   "id": "18029643710932995",
+   "sc": "DhlLiuPJlyv",
+   "pk": "4063705003391868079",
+   "date": "2026-12-30",
+   "title": "Merci le sport, merci les potes, merci 2026, et merci… toi, qui regardes mes vid",
+   "views": 4320,
+   "saves": 4,
+   "follows": 0
+  },
+  {
+   "id": "17915789901606298",
+   "sc": "DhiWr-YJBq8",
+   "pk": "4062909592779365052",
+   "date": "2026-12-29",
+   "title": "Un peu de patience",
+   "views": 88647,
+   "saves": 70,
+   "follows": 13
+  },
+  {
+   "id": "18168864736552515",
+   "sc": "DhiDhYeJrDt",
+   "pk": "4062825301999530221",
+   "date": "2026-12-29",
+   "title": "Objectif rater aucun virage",
+   "views": 29694,
+   "saves": 23,
+   "follows": 4
+  },
+  {
+   "id": "18126265169064291",
+   "sc": "DhiWIZpJMVA",
+   "pk": "4062907148154488128",
+   "date": "2026-12-29",
+   "title": "Best feeling",
+   "views": 15861,
+   "saves": 22,
+   "follows": 5
+  },
+  {
+   "id": "18514743133102526",
+   "sc": "DhiuOoHpYq-",
+   "pk": "4063013129131756222",
+   "date": "2026-12-29",
+   "title": "Les transitions c’est surtout des points de charisme…",
+   "views": 9720,
+   "saves": 3,
+   "follows": 1
+  },
+  {
+   "id": "18152142595603214",
+   "sc": "DhiqM57JD53",
+   "pk": "4062995418624310903",
+   "date": "2026-12-29",
+   "title": "Revisited Cornfield chase",
+   "views": 126,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "id": "18118503107156314",
+   "sc": "DhaEAODJ3zp",
+   "pk": "4060575621299272937",
+   "date": "2026-12-26",
+   "title": "2026 était un bel échauffement",
+   "views": 27666,
+   "saves": 22,
+   "follows": 10
+  },
+  {
+   "id": "18207088096379765",
+   "sc": "DhayTJHJo7E",
+   "pk": "4060779231807180484",
+   "date": "2026-12-26",
+   "title": "Je me suis rattrapé en vélo quand même. Mais j’aime tellement mon canal…",
+   "views": 2335,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "id": "18670298704033036",
+   "sc": "DhavrSqpSaK",
+   "pk": "4060767697194264202",
+   "date": "2026-12-26",
+   "title": "Vous visez combien d’Everest en 2027 ? Dites en commentaires !",
+   "views": 2293,
+   "saves": 0,
+   "follows": 2
+  },
+  {
+   "id": "18643938607022460",
+   "sc": "DharfCwJGfJ",
+   "pk": "4060749263286855625",
+   "date": "2026-12-26",
+   "title": "Et dire que 2027 sera encore plus beau.",
+   "views": 164,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "id": "17956863816349912",
+   "sc": "Dhanr-BpTcB",
+   "pk": "4060732559378953985",
+   "date": "2026-12-26",
+   "title": "Abonne-toi car 2027 sera encore plus beau !",
+   "views": 155,
+   "saves": 0,
+   "follows": 0
+  },
+  {
+   "id": "18404787040207325",
+   "sc": "DhQetEKN2X3",
+   "pk": "4057878302498973175",
+   "date": "2026-12-22",
+   "title": "Cette aventure ce n’est pas seulement la mienne.",
+   "views": 7278,
+   "saves": 5,
+   "follows": 6
+  },
+  {
+   "id": "18156844675503917",
+   "sc": "Dg79uo4tbLz",
+   "pk": "4052103775584105203",
+   "date": "2026-12-14",
+   "title": "Vous êtes où dans la matrice vous ?",
+   "views": 210526,
+   "saves": 316,
+   "follows": 39
+  },
+  {
+   "id": "18110270936369146",
+   "sc": "Dg75bMKtshB",
+   "pk": "4052084846891550785",
+   "date": "2026-12-14",
+   "title": "L’astuce ultime pour ne plus jamais crever !!",
+   "views": 38955,
+   "saves": 125,
+   "follows": 26
+  },
+  {
+   "id": "17974407929964512",
+   "sc": "Dg79Ha8NGWX",
+   "pk": "4052101080550761879",
+   "date": "2026-12-14",
+   "title": "A choisir : mauvais triathlète ou mauvais père",
+   "views": 7871,
+   "saves": 4,
+   "follows": 2
+  },
+  {
+   "id": "18217683670368982",
+   "sc": "Dg1-AwWt7Ff",
+   "pk": "4050416170694062431",
+   "date": "2026-12-12",
+   "title": "Le meilleur cadeau de Noël pour un cycliste ?",
+   "views": 18131,
+   "saves": 21,
+   "follows": 9
+  },
+  {
+   "id": "18085736909549091",
+   "sc": "Dg16BZmN-O5",
+   "pk": "4050398622791492537",
+   "date": "2026-12-12",
+   "title": "Ou les Nike Apex si tu insistes…",
+   "views": 5794,
+   "saves": 5,
+   "follows": 3
+  },
+  {
+   "id": "18145841239719359",
+   "sc": "DgxsfluN2MD",
+   "pk": "4049213224836883203",
+   "date": "2026-12-10",
+   "title": "Plus elle est petite, mieux c’est finalement…",
+   "views": 6354,
+   "saves": 58,
+   "follows": 9
+  },
+  {
+   "id": "17870378748675389",
+   "sc": "DgvDJSHxmzh",
+   "pk": "4048468422101986529",
+   "date": "2026-12-09",
+   "title": "T’as déjà checké la position de tes cales ? C’est la base",
+   "views": 5140,
+   "saves": 22,
+   "follows": 3
+  },
+  {
+   "id": "17980897055935855",
+   "sc": "DgseVNfRjFp",
+   "pk": "4047743564086915433",
+   "date": "2026-12-08",
+   "title": "Abonne-toi pour plus de tips !",
+   "views": 58029,
+   "saves": 797,
+   "follows": 133
+  },
   {
    "id": "18239439478323018",
    "sc": "DgqDiBONkzS",
    "pk": "4047062747059735762",
    "date": "2026-12-07",
    "title": "Reste jusqu’à la fin si tu veux me voir essayer de faire la star sur un rooftop.",
-   "views": 7351,
-   "saves": 4,
+   "views": 10517,
+   "saves": 6,
    "follows": 2
   },
   {
@@ -19,9 +309,9 @@
    "pk": "4046220751257617400",
    "date": "2026-12-06",
    "title": "En même temps il les ferment beaucoup trop tôt.",
-   "views": 294853,
-   "saves": 60,
-   "follows": 47
+   "views": 334429,
+   "saves": 61,
+   "follows": 56
   },
   {
    "id": "18082507667410381",
@@ -29,8 +319,8 @@
    "pk": "4044134366106119645",
    "date": "2026-12-03",
    "title": "Faut bien justifier les études, quand tout ce qu’on aime dans la vie d’adulte, c",
-   "views": 75978,
-   "saves": 84,
+   "views": 82187,
+   "saves": 94,
    "follows": 19
   },
   {
@@ -39,9 +329,9 @@
    "pk": "4043416548491611799",
    "date": "2026-12-02",
    "title": "Tuto rapide pour les freins qui couinent",
-   "views": 19669,
-   "saves": 29,
-   "follows": 2
+   "views": 21495,
+   "saves": 34,
+   "follows": 5
   },
   {
    "id": "18139667332733766",
@@ -49,8 +339,8 @@
    "pk": "4043409184233117900",
    "date": "2026-12-02",
    "title": "Hop hop hop l’hiver on se dépêche, y’en a qui veulent bosser.",
-   "views": 4263,
-   "saves": 5,
+   "views": 5178,
+   "saves": 6,
    "follows": 1
   },
   {
@@ -59,9 +349,9 @@
    "pk": "4041969625296290618",
    "date": "2026-11-30",
    "title": "Les éducatifs en natation on en pense quoi la team ??",
-   "views": 7337,
-   "saves": 10,
-   "follows": 3
+   "views": 8116,
+   "saves": 13,
+   "follows": 4
   },
   {
    "id": "17991827751088977",
@@ -69,8 +359,8 @@
    "pk": "4040345679832775344",
    "date": "2026-11-28",
    "title": "L’EP1 de mon podcast avec @evaamarsac dispo sur ma chaîne YouTube en bio !!",
-   "views": 17479,
-   "saves": 23,
+   "views": 19330,
+   "saves": 26,
    "follows": 5
   },
   {
@@ -79,8 +369,8 @@
    "pk": "4039050227736877921",
    "date": "2026-11-26",
    "title": "Le premier épisode de mon podcast Transitions est sorti sur YouTube !!!",
-   "views": 28567,
-   "saves": 33,
+   "views": 32692,
+   "saves": 35,
    "follows": 6
   },
   {
@@ -89,9 +379,9 @@
    "pk": "4038329941991173287",
    "date": "2026-11-25",
    "title": "Alors les lunettes on les met par dessus ou par dessous le bonnet ??",
-   "views": 18882,
-   "saves": 62,
-   "follows": 26
+   "views": 20994,
+   "saves": 68,
+   "follows": 30
   },
   {
    "id": "18047366399836526",
@@ -99,9 +389,9 @@
    "pk": "4035339499086445022",
    "date": "2026-11-21",
    "title": "Tout mais pas ÇA",
-   "views": 135318,
-   "saves": 190,
-   "follows": 46
+   "views": 149762,
+   "saves": 211,
+   "follows": 54
   },
   {
    "id": "18094932764230151",
@@ -109,9 +399,9 @@
    "pk": "4034719543667930890",
    "date": "2026-11-20",
    "title": "Free Watts EP3 · manivelles",
-   "views": 36317,
-   "saves": 250,
-   "follows": 158
+   "views": 37872,
+   "saves": 266,
+   "follows": 170
   },
   {
    "id": "18126337699902846",
@@ -119,9 +409,9 @@
    "pk": "4033934852648970136",
    "date": "2026-11-19",
    "title": "C'était ça ou le navigo",
-   "views": 117152,
-   "saves": 160,
-   "follows": 24
+   "views": 141698,
+   "saves": 182,
+   "follows": 31
   },
   {
    "id": "17913610896475922",
@@ -129,7 +419,7 @@
    "pk": "4029534832214610740",
    "date": "2026-11-13",
    "title": "On a eu chaud… une idée d’objectif pour l’année pro ?",
-   "views": 6160,
+   "views": 6380,
    "saves": 1,
    "follows": 1
   },
@@ -139,7 +429,7 @@
    "pk": "4028921236753269861",
    "date": "2026-11-12",
    "title": "",
-   "views": 4486,
+   "views": 4732,
    "saves": 10,
    "follows": 0
   },
@@ -149,7 +439,7 @@
    "pk": "4023065937861456149",
    "date": "2026-11-04",
    "title": "Note pour plus tard : faire de genre de vidéos avant la séance, pour éviter d’av",
-   "views": 8326,
+   "views": 8550,
    "saves": 0,
    "follows": 1
   },
@@ -159,9 +449,9 @@
    "pk": "4021640202907126675",
    "date": "2026-11-02",
    "title": "Pourquoi avoir la bonne transmission ça change tout :",
-   "views": 10774,
+   "views": 11073,
    "saves": 70,
-   "follows": 19
+   "follows": 21
   },
   {
    "id": "17935311672142776",
@@ -169,7 +459,7 @@
    "pk": "4017298078194486306",
    "date": "2026-10-27",
    "title": "MK6 LE VLOG",
-   "views": 7034,
+   "views": 7249,
    "saves": 2,
    "follows": 2
   },
@@ -179,8 +469,8 @@
    "pk": "4013699756095571642",
    "date": "2026-10-22",
    "title": "Le seul test qui a changé mon approche",
-   "views": 24182,
-   "saves": 147,
+   "views": 24426,
+   "saves": 148,
    "follows": 36
   },
   {
@@ -189,8 +479,8 @@
    "pk": "4011536382880504521",
    "date": "2026-10-19",
    "title": "Free Watts EP2 · cockpit",
-   "views": 41881,
-   "saves": 836,
+   "views": 42199,
+   "saves": 838,
    "follows": 178
   },
   {
@@ -199,7 +489,7 @@
    "pk": "4008450417135862411",
    "date": "2026-10-15",
    "title": "Vieux-Boucau is the new Kona.",
-   "views": 21426,
+   "views": 21551,
    "saves": 7,
    "follows": 7
   },
@@ -209,7 +499,7 @@
    "pk": "4007859035028575285",
    "date": "2026-10-14",
    "title": "La densité à @challengevieuxboucau",
-   "views": 14545,
+   "views": 14725,
    "saves": 9,
    "follows": 16
   },
@@ -219,7 +509,7 @@
    "pk": "4006402583658019746",
    "date": "2026-10-12",
    "title": "En vrai je les ai fumés et c’est tout ce qui compte",
-   "views": 20938,
+   "views": 21141,
    "saves": 6,
    "follows": 6
   },
@@ -229,8 +519,8 @@
    "pk": "4002109325431889524",
    "date": "2026-10-06",
    "title": "Bien entendu, gloire au Triban, même avec ses roues. C’est grâce à lui que tout ",
-   "views": 251596,
-   "saves": 149,
+   "views": 252755,
+   "saves": 148,
    "follows": 36
   },
   {
@@ -239,7 +529,7 @@
    "pk": "4000628441000233633",
    "date": "2026-10-04",
    "title": "Sous home trainer et fractionnés nocturnes dans le froid. J’en ai des frissons",
-   "views": 24628,
+   "views": 24753,
    "saves": 52,
    "follows": 3
   },
@@ -249,7 +539,7 @@
    "pk": "3994029434564215303",
    "date": "2026-09-25",
    "title": "The bad day almost stopped me tbh",
-   "views": 6635,
+   "views": 6743,
    "saves": 5,
    "follows": 1
   },
@@ -259,7 +549,7 @@
    "pk": "3992660533419922418",
    "date": "2026-09-23",
    "title": "On peut s’entraîner autant qu’on veut, à la fin, on ne maîtrise jamais tout dans",
-   "views": 21276,
+   "views": 21373,
    "saves": 15,
    "follows": 14
   },
@@ -269,9 +559,9 @@
    "pk": "3989464080554884226",
    "date": "2026-09-19",
    "title": "Ironman Italy speech was…",
-   "views": 66588,
-   "saves": 344,
-   "follows": 54
+   "views": 66907,
+   "saves": 345,
+   "follows": 56
   },
   {
    "id": "17899929750668704",
@@ -279,8 +569,8 @@
    "pk": "3989062937522703966",
    "date": "2026-09-18",
    "title": "Le merch Ironman et la différence entre half et full let’s goooo",
-   "views": 60856,
-   "saves": 90,
+   "views": 62246,
+   "saves": 97,
    "follows": 34
   },
   {
@@ -289,7 +579,7 @@
    "pk": "3988358572574896324",
    "date": "2026-09-17",
    "title": "Dossard 149 @ironmanitaly 70.3",
-   "views": 35201,
+   "views": 35337,
    "saves": 56,
    "follows": 16
   },
@@ -299,9 +589,9 @@
    "pk": "3986093841142220988",
    "date": "2026-09-14",
    "title": "Les tips c’est gratuit, les vlogs aussi. J’espère que ça vous régale, moi j’ai p",
-   "views": 17936,
+   "views": 18301,
    "saves": 14,
-   "follows": 8
+   "follows": 10
   },
   {
    "id": "18132041113650807",
@@ -309,9 +599,9 @@
    "pk": "3979499630053568876",
    "date": "2026-09-05",
    "title": "@bruno_armi tu m’as coûté cher là-dessus…",
-   "views": 267048,
-   "saves": 279,
-   "follows": 112
+   "views": 268061,
+   "saves": 278,
+   "follows": 113
   },
   {
    "id": "18113870456097768",
@@ -319,7 +609,7 @@
    "pk": "3978100190400018773",
    "date": "2026-09-03",
    "title": "Alors on en pense quoi ?",
-   "views": 16212,
+   "views": 16302,
    "saves": 9,
    "follows": 10
   },
@@ -329,9 +619,9 @@
    "pk": "3974508145445141177",
    "date": "2026-08-29",
    "title": "Nouveau vélo : tests de position",
-   "views": 72206,
-   "saves": 243,
-   "follows": 254
+   "views": 73025,
+   "saves": 244,
+   "follows": 257
   },
   {
    "id": "18277488907288447",
@@ -359,9 +649,9 @@
    "pk": "3968029105087408883",
    "date": "2026-08-20",
    "title": "Unboxing du nouveau vélo",
-   "views": 189130,
-   "saves": 449,
-   "follows": 184
+   "views": 190520,
+   "saves": 455,
+   "follows": 188
   },
   {
    "id": "17970205424940419",
@@ -419,8 +709,8 @@
    "pk": "3949867458347943126",
    "date": "2026-07-26",
    "title": "Les essentiels pour sortir à vélo",
-   "views": 51538,
-   "saves": 932,
+   "views": 51685,
+   "saves": 928,
    "follows": 109
   },
   {
@@ -449,9 +739,9 @@
    "pk": "3944091411912428988",
    "date": "2026-07-18",
    "title": "Tubeless : fini les grosses crevaisons",
-   "views": 1883191,
-   "saves": 5186,
-   "follows": 1079
+   "views": 1898668,
+   "saves": 5213,
+   "follows": 1089
   },
   {
    "id": "18087264761134202",
@@ -459,8 +749,8 @@
    "pk": "3939592795368728212",
    "date": "2026-07-12",
    "title": "Tuto tubeless · Paris Bike Co",
-   "views": 146628,
-   "saves": 912,
+   "views": 146771,
+   "saves": 908,
    "follows": 262
   },
   {
@@ -519,7 +809,7 @@
    "pk": "3929495661845149980",
    "date": "2026-06-28",
    "title": "Les électrolytes, c'est pas automatique",
-   "views": 28589,
+   "views": 28640,
    "saves": 199,
    "follows": 93
   },
@@ -589,8 +879,8 @@
    "pk": "3917967625630893876",
    "date": "2026-06-12",
    "title": "Free Watts EP1 · cales",
-   "views": 114628,
-   "saves": 1281,
+   "views": 114687,
+   "saves": 1278,
    "follows": 714
   },
   {
@@ -719,7 +1009,7 @@
    "pk": "3868712407061322916",
    "date": "2026-04-05",
    "title": "Série nutrition · EP1",
-   "views": 34093,
+   "views": 34122,
    "saves": 427,
    "follows": 134
   },
